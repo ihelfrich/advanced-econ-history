@@ -1,0 +1,140 @@
+---
+title: "Concepts & Mechanism Map"
+description: "Path dependence, increasing returns, lock-in — the structural map of how they connect"
+---
+
+## How the mechanisms connect
+
+The diagram below maps the conceptual structure of path dependence and persistence across the syllabus. Every paper on the reading list maps to at least one box.
+
+```{mermaid}
+graph TD
+  CHANCE["Contingent Events\n(small / random)"] --> AMP{"Amplifying\nMechanisms"}
+
+  AMP --> IR["Increasing Returns\nArthur 1989"]
+  AMP --> NE["Network Externalities\nKatz-Shapiro 1985"]
+  AMP --> SC["Switching Costs / Lock-in\nDavid 1985 — QWERTY"]
+  AMP --> SG["Spinoff Genealogy\nKlepper 2007-10"]
+  AMP --> CT["Cultural Transmission\nVoigtländer-Voth 2013\nNunn 2008"]
+  AMP --> IC["Institutional Complementarity\nPierson 2000 · Saxenian 1994"]
+  AMP --> EC["Elite Capture\nAcemoglu-Robinson"]
+
+  IR --> LI["LOCK-IN"]
+  NE --> LI
+  SC --> LI
+  SG --> LI
+  CT --> LI
+  IC --> LI
+  EC --> LI
+
+  LI --> DO["Durable Divergent Outcomes\nSilicon Valley vs Route 128\nEngland vs Spain\nAfrica slave-export districts\netc."]
+
+  CRIT["Liebowitz-Margolis\nCritique"] -.attacks.-> SC
+  CRIT -.attacks.-> NE
+
+  RAPID["Rapid Technological Change"] -.tests.-> LI
+  SCHUMP["Schumpeter:\ncreative destruction"] -.predicts breaks.-> LI
+  SAXEN["Saxenian:\nrapid change exposes lock-in"] -.shows reinforces.-> LI
+```
+
+---
+
+## Mechanism table
+
+| Mechanism | Canonical author(s) | One-line claim | Syllabus location |
+|-----------|---------------------|----------------|-------------------|
+| **Increasing returns** | Arthur (1989) | Adoption breeds adoption; small initial advantages compound | Theoretical scaffolding for all PD claims |
+| **Network externalities** | Katz & Shapiro (1985) | Utility rises with network size → coordination beliefs self-fulfilling | Saxenian's labour-mobility loop; modern AI clustering |
+| **Switching costs / lock-in** | David (1985) | Past investment makes change costly even when better alternatives exist | QWERTY; Route 128 firms locked into proprietary architectures |
+| **Spinoff genealogy** | Klepper (2007, 2010) | Regional persistence because employees of incumbents found nearby successors | Fairchild family tree (Saxenian p. 31) |
+| **Cultural transmission** | Voigtländer-Voth (2013); Nunn (2008) | Beliefs/distrust persist across generations via direct teaching | V-V antisemitism (Week 3); Nunn slave trade (Week 7) |
+| **Institutional complementarity** | Pierson (2000); Saxenian (1994) | Multiple institutions reinforce each other; changing one destabilises the system | Saxenian's "mutually reinforcing components" (p. 8) |
+| **Elite capture / extractive equilibria** | Acemoglu & Robinson | Once an extractive equilibrium is established, elites have incentives to perpetuate it | A&R "Rise of Europe" (Week 1); A&R franchise (Week 8) |
+
+---
+
+## Key distinctions
+
+### Path dependence vs. persistence
+
+These are *not* the same. This distinction can earn you marks.
+
+**Path dependence** (Pierson, Arthur, Saxenian): Operates through *increasing returns feedback*. Each step makes reversal costlier. The system compounds — the further you go down a path, the more costly it is to exit.
+
+**Persistence via transmission** (Nunn, Voigtländer-Voth, A-H-R): Operates through *inheritance without compounding*. Parents teach children; a destroyed community stays destroyed. There is no self-reinforcing dynamic. There is just intergenerational transfer.
+
+**Policy implication:** Path-dependent systems can be re-engineered by investing in the feedback loops (Saxenian, 1994, p. 162). Transmission-persistence systems require generational change.
+
+---
+
+### Chance vs. structure — the false dichotomy
+
+The "only chance" prompt implies a binary: either chance explains outcomes, or structure does. Path dependence dissolves this.
+
+**Path dependence is precisely the framework in which chance events get amplified, through self-reinforcing mechanisms, into large and durable inequalities.**
+
+> Chance is necessary (the spark) + Amplifying mechanisms are necessary (the kindling).
+> Without the spark: no ignition.
+> Without the kindling: no fire.
+
+Small contingent events only matter because they tip systems with multiple equilibria onto one path vs. another. Without increasing returns, those events wash out.
+
+---
+
+### Critical junctures
+
+Pierson's term for moments when contingent events have disproportionate long-run consequences because the system is at a branching point.
+
+| Critical juncture | Long-run path selected | Paper |
+|-------------------|----------------------|-------|
+| Black Death (1347–51) | Higher European wages → urbanisation cycle | Voigtländer-Voth (Week 3) |
+| Germanic invasions → fragmented Europe | Representative government + consent | Stasavage (Week 5) |
+| Glorious Revolution (1688) | Parliamentary supremacy + property rights | North-Weingast (Week 6) |
+| Atlantic trade opening (post-1500) | Merchant power in countries with weak monarchies | A&R (Week 1) |
+| Gutenberg press (Mainz, ~1450) | Cities near Mainz grow faster for a century | Dittmar (2011) |
+| Shockley Semiconductor moves to Palo Alto (1956) | Silicon Valley network system compounds | Saxenian (1994) |
+| Slave trade raids by country (1400–1900) | Persistent income gaps in Africa | Nunn (2008) |
+| Holocaust severity in Russian cities | Permanent social-structure destruction | A-H-R (Week 10) |
+
+---
+
+## Papers by theme
+
+::: {.callout-tip}
+Useful for finding which paper to use for a particular argument.
+:::
+
+### Theme: colonialism and extraction
+- Acemoglu, Johnson & Robinson (2005, Week 1) — Atlantic trade, extractive vs. inclusive institutions
+- Nunn (2008, Week 7) — slave trade, persistent underdevelopment in Africa
+- Dell (2010) — Peru's forced mining labour, persistent local poverty
+
+### Theme: institutions and property rights
+- North & Weingast (1989, Week 6) — Glorious Revolution, credible commitment
+- Cantoni & Yuchtman (2014, Week 2) — legal institutions, medieval Germany
+- Stasavage (2016, Week 5) — origins of representative government
+
+### Theme: path dependence (theoretical)
+- Pierson (2000, Week 4) — increasing returns in politics *(most important theoretical paper)*
+- Arthur (1989) — competing technologies, lock-in
+- Katz & Shapiro (1985) — network externalities
+
+### Theme: path dependence (empirical)
+- Saxenian (1994) — Silicon Valley vs. Route 128
+- Voigtländer & Voth (2013, Week 3) — plague, war, urbanisation
+- Acemoglu, Hassan & Robinson (2011, Week 10) — Holocaust legacy in Russia
+
+### Theme: democracy and political change
+- Acemoglu & Robinson (2000, Week 8) — franchise extension as commitment device
+- Stasavage (2016, Week 5) — European representative government origins
+
+### Theme: culture and divergence
+- Landes (2006, Week 9) — why Europe and not China
+- Voigtländer & Voth (2013) — cultural transmission of antisemitism
+- Nunn (2008) — slave trade and transmitted distrust
+
+### Theme: technology and diffusion
+- Arthur (1989) — competing technologies, lock-in
+- Dittmar (2011) — printing press and city growth
+- Cantoni (2012) — Protestantism diffusion in Holy Roman Empire
+- Schumpeter (1943) — creative destruction

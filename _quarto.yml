@@ -1,0 +1,54 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Advanced Topics in Economic History"
+  description: "Argument-construction toolkit for KCL 6SSPP363 — search readings, evidence, and mechanisms to build essay arguments for any prompt"
+  site-url: "https://ihelfrich.github.io/advanced-econ-history"
+  search:
+    location: navbar
+    type: overlay
+    copy-button: true
+  navbar:
+    background: primary
+    search: true
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Argument Builder"
+        href: argument-builder.qmd
+      - text: "Evidence Bank"
+        href: evidence-bank.qmd
+      - text: "Prompt Families"
+        href: prompt-families.qmd
+      - text: "Readings"
+        menu:
+          - text: "Core Readings (Weeks 1–10)"
+            href: readings/core.qmd
+          - text: "Additional Readings"
+            href: readings/additional.qmd
+          - text: "Full Knowledge Corpus"
+            href: corpus.qmd
+      - text: "Reference"
+        menu:
+          - text: "Concepts & Mechanisms"
+            href: concepts.qmd
+          - text: "Worked Examples"
+            href: essay/seams.qmd
+          - text: "Marking Criteria"
+            href: essay/marking.qmd
+  page-footer:
+    left: "KCL 6SSPP363 · Advanced Topics in Economic History"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme: flatly
+    toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    page-layout: full
+    smooth-scroll: true
+    highlight-style: github
+    css: styles.css

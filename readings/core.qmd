@@ -1,0 +1,400 @@
+---
+title: "Core Readings — Weeks 1–10"
+description: "All ten weekly readings with full abstracts, key arguments, themes, and Drive links"
+---
+
+::: {.callout-tip}
+Use **Ctrl+F / Cmd+F** to search this page, or use the site-wide search bar at the top for cross-page search.
+:::
+
+---
+
+## Week 1 — Atlantic Trade and Institutional Change
+
+::: {.paper-card}
+### Acemoglu, Johnson & Robinson (2005)
+
+::: {.paper-meta}
+<span class="week-badge">Week 1</span>
+*The American Economic Review*, Vol. 95, No. 3, pp. 546–579
+:::
+
+<span class="tag tag-inst">Institutions</span>
+<span class="tag tag-colon">Colonialism</span>
+<span class="tag tag-trade">Atlantic trade</span>
+<span class="tag tag-path">Path dependence</span>
+
+::: {.paper-abstract}
+**The rise of Western Europe after 1500** is due largely to growth in countries with access to the Atlantic Ocean and substantial Atlantic trade (New World, Africa, Asia). Atlantic trade affected Europe not only directly, but indirectly by inducing institutional change. Where initial political institutions placed **significant checks on the monarchy**, Atlantic trade growth **strengthened merchant groups**, who pushed for property-rights protections — and those institutional changes drove subsequent economic growth.
+
+**Mechanism:** Atlantic access + weak initial monarchy → merchant power → inclusive institutions → growth. Countries with strong monarchies (Spain, Portugal) saw the *opposite* — trade enriched the Crown rather than merchants, reinforcing extractive institutions.
+
+**Empirical strategy:** Urbanisation rates as a proxy for income per capita across Western European countries, 1500–1850. Differential growth of Atlantic traders vs. non-traders.
+
+**Key finding:** Between 1500 and 1850, virtually all Western European growth differential is accounted for by Atlantic-access nations. Initial political institutions determine *who* captures the gains from trade.
+:::
+
+::: {.keyquote}
+"Where 'initial' political institutions placed significant checks on the monarchy, the growth of Atlantic trade strengthened merchant groups by constraining the power of the monarchy, and helped merchants obtain changes in institutions to protect property rights. These changes were central to subsequent economic growth."
+<cite>AER 2005, p. 546</cite>
+:::
+
+**Connects to essay:** Colonialism prompt directly. Also illustrates A&R's general model of how extractive vs. inclusive initial conditions diverge — relevant to any "history determines outcomes" argument.
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1X4b-J1kHBGYGbg9OegygXQv-g2oIVnzV/view) · [Full folder](https://drive.google.com/drive/folders/1cJS3j8LCodmj8C-KWD_Q4F7U957_-4CU)
+:::
+:::
+
+---
+
+## Week 2 — Medieval Universities and Commercial Revolution
+
+::: {.paper-card}
+### Cantoni & Yuchtman (2014)
+
+::: {.paper-meta}
+<span class="week-badge">Week 2</span>
+*The Quarterly Journal of Economics*, Vol. 129, No. 2, pp. 823–887
+:::
+
+<span class="tag tag-inst">Legal institutions</span>
+<span class="tag tag-path">Path dependence</span>
+<span class="tag tag-trade">Commerce</span>
+
+::: {.paper-abstract}
+**Do universities cause economic growth?** Using new data on market establishment in medieval Germany, this paper tests whether the foundation of universities after 1386 (following the papal schism, which cut German students off from French and Italian universities) causally expanded local economic activity.
+
+**Mechanism:** Universities trained students in newly rediscovered Roman and canon law. Legally-trained graduates served in administrative positions that *reduced uncertainty* in trade, enabling the Commercial Revolution to proceed.
+
+**Empirical strategy:** The papal schism of 1378 is an exogenous shock to university supply. Distance to the nearest newly-founded German university instruments for legal training. The trend rate of market establishment breaks upward in 1386, and the break is largest where distance to a university shrank most.
+
+**Key finding:** Cities near newly-founded universities established markets at significantly higher rates after 1386. No differential pre-trend, confirming causality. Legal training — not just the presence of educated workers in general — is the channel.
+:::
+
+::: {.keyquote}
+"Universities provided training in newly rediscovered Roman and canon law; students with legal training served in positions that reduced the uncertainty of trade in the Middle Ages."
+<cite>QJE 2014, p. 823</cite>
+:::
+
+**Connects to essay:** Institutional persistence — legal infrastructure compounds over time. Also a clean example of how to make causal claims in economic history (exogenous variation + pre-trend test).
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1Hnir-RXWtaRdRAvS2UBG-aBIISx3uM5C/view)
+:::
+:::
+
+---
+
+## Week 3 — Plague, War, and Early Modern Divergence
+
+::: {.paper-card}
+### Voigtländer & Voth (2013)
+
+::: {.paper-meta}
+<span class="week-badge">Week 3</span>
+*Review of Economic Studies*, Vol. 80, pp. 774–811
+:::
+
+<span class="tag tag-war">War</span>
+<span class="tag tag-path">Path dependence</span>
+<span class="tag tag-demo">Urbanisation</span>
+
+::: {.paper-abstract}
+**How did Europe escape the Iron Law of Wages?** A simple Malthusian model with two sectors and multiple steady states explains why European per capita incomes and urbanisation rates rose between 1350 and 1700 — a period with *no* significant productivity growth.
+
+**Mechanism:** The Black Death (1347–51) raised wages by reducing population. Higher wages → Engel's Law → increased demand for urban goods → cities grew. European cities were *unhealthy* (mortality hubs), so rising urbanisation itself raised aggregate death rates. Wars, financed by new tax revenues from richer cities, spread disease further. The result: a self-sustaining demographic-economic regime with *permanently* higher per capita income, before industrialisation.
+
+**The "Three Horsemen":** Plague + War + Urbanisation form a mutually reinforcing cycle that broke the Malthusian equilibrium. Wars were *good* for long-run development (via disease spread and population control) even if devastating short-term.
+
+**Key finding:** Calibration shows the model can account for the sustained rise in European urbanisation and permanently higher per capita incomes by 1700, *without* invoking technological change.
+:::
+
+::: {.keyquote}
+"Wars contributed importantly to the 'Rise of Europe', even if they had negative short-run effects. We thus trace Europe's precocious rise to economic riches to interactions of the plague shock with the belligerent political environment and the nature of cities."
+<cite>ReStud 2013, p. 774</cite>
+:::
+
+**Connects to essay:** "War vs. trade" prompt directly. Also: a Malthusian model as baseline for understanding premodern economies. The path-dependent mechanism here is demographic (shock → new steady state, hard to reverse).
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/124AmRjXKJP5G0WXQDPrqAwvH6X8Sw_d2/view)
+:::
+:::
+
+---
+
+## Week 4 — The Theory of Path Dependence
+
+::: {.paper-card}
+### Pierson (2000)
+
+::: {.paper-meta}
+<span class="week-badge">Week 4</span>
+*American Political Science Review*, Vol. 94, No. 2, pp. 251–267
+:::
+
+<span class="tag tag-path">Path dependence — theory</span>
+<span class="tag tag-inst">Institutions</span>
+
+::: {.paper-abstract}
+**The canonical theoretical statement** of path dependence in social science. Pierson grounds the concept in *increasing returns* — dynamic processes in which the benefits of a current activity increase with the extent of prior adoption — and argues that such processes are likely to be prevalent in political life.
+
+**Five key properties of increasing-returns processes:**
+
+1. **Unpredictability:** Small early events can determine outcomes; ex-ante knowledge of preferences doesn't predict which equilibrium is reached.
+2. **Inflexibility:** Once a path is established, it becomes progressively harder to exit.
+3. **Non-ergodicity:** Historical "small events" are not averaged away; they can decide the outcome permanently.
+4. **Potential inefficiency:** The selected path may be inferior to alternatives not taken.
+5. **Critical junctures:** Specific moments when contingent events tip the trajectory.
+
+**Why politics is especially prone to path dependence:** Political institutions are not priced in markets (no arbitrage); collective action problems make switching hard; public goods and authority structures have huge setup costs; and political actors *actively work to lock in* advantageous arrangements.
+
+**Distinction from mere "persistence":** Pierson is precise. Path dependence requires increasing returns feedback — each step makes reversal costlier. Simple persistence (habits, culture, inheritance) is *not* path dependence in Pierson's sense.
+:::
+
+::: {.keyquote}
+"Specific patterns of timing and sequence matter; a wide range of social outcomes may be possible; large consequences may result from relatively small or contingent events; particular courses of action, once introduced, can be almost impossible to reverse."
+<cite>APSR 2000, p. 251</cite>
+:::
+
+**Connects to essay:** This is the theoretical backbone for *any* answer to the "only chance" prompt. Pierson gives you the vocabulary (critical junctures, increasing returns, lock-in) and the precise definition of path dependence. Must cite.
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1dNr9O210G5NVAmdP8XDckoX_eRxxGW9k/view)
+:::
+:::
+
+---
+
+## Week 5 — Representation and Consent in Europe
+
+::: {.paper-card}
+### Stasavage (2016)
+
+::: {.paper-meta}
+<span class="week-badge">Week 5</span>
+*Annual Review of Political Science*, Vol. 19, pp. 145–162
+:::
+
+<span class="tag tag-demo">Democracy</span>
+<span class="tag tag-inst">Institutions</span>
+<span class="tag tag-war">War</span>
+
+::: {.paper-abstract}
+**Why did representative government emerge in medieval Western Europe and not elsewhere?** Stasavage reviews three candidate explanations — political ideas, economic development, and warfare — and finds that the best answer may ultimately be accidental.
+
+**The accident:** Germanic invasions destroyed the Western Roman Empire, fragmenting Europe into small, weak polities. Small size → low transaction costs for assembling representative bodies. Weak rulers → consent of the governed was *necessary* for taxation. This combination did not arise in the Byzantine Empire, the Abbasid Caliphate, or Song Dynasty China, where large, unified states could tax without assembly.
+
+**Comparing to non-European cases:** Byzantine and Chinese rulers were strong enough to tax without consent. Europe's fragmentation was not a liability for democracy — it was the necessary precondition.
+
+**Implications for today:** These conclusions should temper optimism about rapid democratisation. The conditions that produced European representative government (fragmentation, weak rulers, costly warfare) are structural; they cannot be recreated by political will alone.
+:::
+
+::: {.keyquote}
+"In a curious way, then, we might say, 'No barbarian invasions, no democracy.'"
+<cite>Annu. Rev. Polit. Sci. 2016, p. 145</cite>
+:::
+
+**Connects to essay:** Institutional origins as path-dependent / historically contingent. The "accident" of barbarian invasions = a classic critical juncture. Stasavage is less often cited than North-Weingast or A&R but offers a comparative perspective (Europe vs. Asia) that strengthens any argument about why institutional divergence is not predetermined.
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1FYDqdhNfGT8v-p2S2bzcsTmAq3FzBwU3/view)
+:::
+:::
+
+---
+
+## Week 6 — The Glorious Revolution and Property Rights
+
+::: {.paper-card}
+### North & Weingast (1989)
+
+::: {.paper-meta}
+<span class="week-badge">Week 6</span>
+*The Journal of Economic History*, Vol. 49, No. 4, pp. 803–832
+:::
+
+<span class="tag tag-inst">Institutions</span>
+<span class="tag tag-path">Commitment</span>
+<span class="tag tag-demo">Property rights</span>
+
+::: {.paper-abstract}
+**The Glorious Revolution of 1688** as a case study in institutional change. North and Weingast argue that the constitutional arrangements that emerged — a Parliament with real power to constrain the Crown — allowed the government to *credibly commit* to upholding property rights and not confiscating wealth.
+
+**The commitment problem:** A ruler who *says* they will protect property rights is not credible — fiscal necessity will eventually lead to violation. The only reliable commitment is one enforced by an institution the ruler cannot easily override. Parliament provided this.
+
+**Evidence:** Capital markets responded. Government borrowing costs fell dramatically after 1688; private capital markets deepened. The evidence from interest rates on government debt is the cleanest test that investors *believed* the commitment was real.
+
+**Channel:** Secure property rights → greater investment → economic growth. The institutional change was necessary *because* the commitment would not have been credible otherwise.
+
+**Legacy:** This paper is foundational for the "institutions matter" programme in economic history. It establishes that constraints on executive power are not just politically nice — they have measurable economic consequences.
+:::
+
+::: {.keyquote}
+"Rules the sovereign can readily revise differ significantly in their implications for performance from exactly the same rules when not subject to revision."
+<cite>JEH 1989, p. 803</cite>
+:::
+
+**Connects to essay:** Institutions-persistence argument. The Glorious Revolution = critical juncture; Parliamentary supremacy = lock-in of a new institutional path. Capital market evidence makes the causal story quantitative.
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1vaewsraD3dfkC_ZppbfCQ7xYgYh7RDS6/view)
+:::
+:::
+
+---
+
+## Week 7 — Africa's Slave Trades
+
+::: {.paper-card}
+### Nunn (2008)
+
+::: {.paper-meta}
+<span class="week-badge">Week 7</span>
+*The Quarterly Journal of Economics*, Vol. 123, No. 1, pp. 139–176
+:::
+
+<span class="tag tag-colon">Colonialism</span>
+<span class="tag tag-path">Persistence</span>
+<span class="tag tag-inst">Africa</span>
+
+::: {.paper-abstract}
+**Can Africa's slave trades explain its current underdevelopment?** Nunn constructs estimates of slave exports from each African country across four centuries (1400–1900) using shipping records and ethnic identifiers, and tests whether countries that exported more slaves are poorer today.
+
+**Finding:** A robust negative relationship between slave exports per land area and current income. The most heavily raided countries are among the poorest today. Instrumental variable analysis (using the distance of each country from the slave-trade destination ports as an instrument for slave-export intensity) supports a causal interpretation.
+
+**Mechanism (proposed):** The slave trades disrupted and distorted political institutions within Africa. To obtain slaves, Africans captured other Africans — creating intertribal conflict, destroying trust, and weakening state formation. These effects on social capital and institutions persist.
+
+**Distinction:** This is *persistence via cultural transmission* (distrust transmitted across generations), not path dependence in Pierson's strict sense. There is no compounding feedback making reversal costlier over time — just inheritance.
+
+**Caveats:** The author notes endogeneity concerns (weaker states may have been *more* vulnerable to slave raids in the first place) and addresses them through the IV strategy, but the mechanism story remains partly inferred.
+:::
+
+::: {.keyquote}
+"The African countries that are the poorest today are the ones from which the most slaves were taken."
+<cite>QJE 2008, p. 140</cite>
+:::
+
+**Connects to essay:** Directly relevant to the colonialism/sub-Saharan Africa prompt. Distinguishing Nunn's persistence-via-transmission from Pierson's path dependence (increasing returns) is a mark-earning move — see [Seam A2](../essay/seams.qmd#seam-a2).
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1qPWUR6g9q3YeTyLSa1B0K7-B5D0CGkPD/view)
+:::
+:::
+
+---
+
+## Week 8 — Franchise Extension and the Threat of Revolution
+
+::: {.paper-card}
+### Acemoglu & Robinson (2000)
+
+::: {.paper-meta}
+<span class="week-badge">Week 8</span>
+*The Quarterly Journal of Economics*, Vol. 115, No. 4, pp. 1167–1199
+:::
+
+<span class="tag tag-demo">Democracy</span>
+<span class="tag tag-inst">Inequality</span>
+<span class="tag tag-path">Commitment</span>
+
+::: {.paper-abstract}
+**Why did 19th-century elites voluntarily extend voting rights?** A&R argue this was a *strategic commitment device* to prevent revolution. The key insight: the elite could promise to redistribute wealth under existing political institutions, but such promises would not be credible — fiscal necessity and changing circumstances would lead them to renege. Extending the franchise *changed the political equilibrium itself*, making redistribution credible.
+
+**Model:** Rising inequality (via industrialisation) → increased threat of revolution → elite faces choice between: (a) costly redistribution promises (non-credible) vs. (b) franchise extension (permanent commitment to redistribution, costly but credible). They choose (b) when revolution threat is high enough.
+
+**Kuznets curve explanation:** Inequality rises during industrialisation, peaks at the point of franchise extension, then falls as redistribution follows democratisation. This matches the historical pattern in Britain and most Western European nations.
+
+**Evidence:** Britain's franchise extensions (1832, 1867, 1884) each followed periods of significant social unrest. The timing fits the theory.
+:::
+
+::: {.keyquote}
+"Extending the franchise acted as a commitment to future redistribution and prevented social unrest. In contrast to democratisation, the promise by the elite to redistribute in the future, while maintaining political power, would not have been credible."
+<cite>QJE 2000, p. 1168</cite>
+:::
+
+**Connects to essay:** A&R's elite-incentive framework applies to both prompts. For colonialism: why did colonisers extract rather than invest? For path dependence: extractive equilibria are self-reinforcing because elites with power use it to perpetuate their own advantage.
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1Q8Dgk_IsKjtQ-ih3A5G1H8FKv-Etwx-N/view)
+:::
+:::
+
+---
+
+## Week 9 — Why Europe and Not China?
+
+::: {.paper-card}
+### Landes (2006)
+
+::: {.paper-meta}
+<span class="week-badge">Week 9</span>
+*Journal of Economic Perspectives*, Vol. 20, No. 2, pp. 3–22
+:::
+
+<span class="tag tag-inst">Culture</span>
+<span class="tag tag-path">Divergence</span>
+<span class="tag tag-trade">Great Divergence</span>
+
+::: {.paper-abstract}
+**A polemical and culturalist account** of European exceptionalism. Landes argues against "luck" or contingency explanations: Europe's rise was not an accident of geography or timing. It reflected deeper differences in culture, institutions, and intellectual openness — in particular, Europe's capacity for *rational, systematic inquiry* into nature and its *legal and institutional protections* for entrepreneurs.
+
+**Against the revisionist view:** Landes directly attacks "multicultural" historians (Pomeranz, Goody) who argue that Europe's lead was contingent or that Asia was equally poised for an industrial revolution. His response: the Portuguese success in the Indian Ocean was *not* luck — it was the result of decades of systematic navigation technology investment.
+
+**China's puzzle:** China had many of the ingredients — printing, gunpowder, advanced clocks, ocean-going ships — earlier than Europe. But it lacked: (a) the cultural valuation of technological innovation and individual entrepreneurship, (b) secure property rights for merchants, (c) the competitive state system that incentivised military and commercial innovation.
+
+**Methodological stance:** Landes is openly structuralist and anti-contingency — closer to A&R than to Pierson. He sees deep cultural and institutional features as explanatory, not contingent events.
+:::
+
+::: {.keyquote}
+"Don't you believe it. These affirmations of Asian priority are especially prominent and urgent nowadays because a new inversion is bringing Asia to the fore."
+<cite>JEP 2006, p. 4</cite>
+:::
+
+**Connects to essay:** The culturalist/institutionalist side of the "chance vs. structure" debate. Landes is the hardest form of the "structure explains everything" position — useful for setting up the path-dependence middle ground.
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/14j5uQRrMNwFDKE1egZQjdgly0mPoNBvu/view)
+:::
+:::
+
+---
+
+## Week 10 — The Holocaust's Legacy in Russia
+
+::: {.paper-card}
+### Acemoglu, Hassan & Robinson (2011)
+
+::: {.paper-meta}
+<span class="week-badge">Week 10</span>
+*The Quarterly Journal of Economics*, Vol. 126, pp. 895–946
+:::
+
+<span class="tag tag-path">Persistence</span>
+<span class="tag tag-inst">Social structure</span>
+<span class="tag tag-colon">Historical shock</span>
+
+::: {.paper-abstract}
+**Can the Holocaust explain long-run economic outcomes in Russia?** A-H-R document a statistical association between the severity of Nazi persecution of Jews in Russian cities/oblasts and long-run economic and political outcomes after the Soviet collapse.
+
+**Finding:** Cities where the Holocaust was more intense are *smaller* today and have higher communist vote shares. Oblasts with higher Holocaust intensity have lower per capita income and wages since 1991.
+
+**Proposed mechanism:** The Holocaust permanently altered the *social structure* of these regions. Jewish communities in Russia were concentrated in liberal professions, commerce, and technical fields. Their destruction removed an economically critical and socially mobile group — leaving a permanent hole in the social fabric.
+
+**Methodological template:** Use pre-war Jewish population fraction × German occupation as a proxy for Holocaust intensity. Pre-war trends show no differential, supporting identification.
+
+**Relation to Nunn (Week 7):** Both are "persistence via transmission/destruction" papers, not path dependence in Pierson's sense. The mechanism is permanent removal or inheritance rather than compounding feedback.
+:::
+
+::: {.keyquote}
+"The lasting impact of the Holocaust may be attributable to a permanent change it induced in the social structure across different regions of Russia."
+<cite>QJE 2011, p. 895</cite>
+:::
+
+**Connects to essay:** Strongest empirical case for the "historical shocks have very long-run effects" claim. The methodological approach (using a quasi-random catastrophic shock as natural experiment) is also a model for how causal economic history works.
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1Fh2N50jCukm0s-DwHUqBg47j2-515cZo/view)
+:::
+:::

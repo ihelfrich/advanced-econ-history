@@ -1,0 +1,228 @@
+---
+title: "Prompt Families"
+subtitle: "Ten recurring debates — recognise the type, run the play"
+---
+
+::: {.callout-tip}
+Almost every essay or exam prompt in 6SSPP363 is a variation on one of these ten debates. Identify the family ([Step 2 of the Argument Builder](argument-builder.qmd#step-2)), and you are running a known play rather than starting cold. Several prompts blend two families — that is normal, and usually means the best essay draws on both.
+:::
+
+---
+
+## 1 · Luck vs. structure {#family-luck}
+
+::: {.family-card}
+**Typical phrasings:** "Only chance can explain why some countries have done well economically while others have not." · "Economic success is largely a matter of luck." · "Divergence is unpredictable."
+
+**The trap:** Treating it as a yes/no on whether chance matters. Both pure-chance and pure-determinism answers are weak.
+
+**The key move:** Refuse the dichotomy. Path dependence is precisely the framework in which chance events are *amplified* by self-reinforcing mechanisms into durable inequality. Chance is the spark; amplifying mechanisms are the kindling. Neither alone produces fire.
+
+**Go-to mechanisms:** Increasing returns · network externalities · institutional complementarity · critical junctures.
+
+**Go-to papers:** Pierson (2000) for the theory; Arthur (1989) for the formal model; Saxenian (1994) for the cleanest empirical case; A&R (2005) for the country scale.
+
+**Strongest counter:** Liebowitz-Margolis — genuine lock-in is rarer than claimed; markets arbitrage inefficient paths away. Concede this for consumer-technology standards; hold the line for institutional and regional cases that cannot be arbitraged.
+
+::: {.fc-thesis}
+**Thesis shape:** "Chance and structure are not rivals. Contingent events explain divergence, but only because [mechanism] amplified them — identical sparks elsewhere, lacking that mechanism, produced nothing."
+:::
+:::
+
+---
+
+## 2 · Colonialism & extraction {#family-colonialism}
+
+::: {.family-card}
+**Typical phrasings:** "Colonialism explains why sub-Saharan Africa is poorer than western Europe." · "The slave trades are responsible for African underdevelopment." · "Extractive colonial institutions cause present-day poverty."
+
+**The trap:** A flat yes ("colonialism caused everything") invites the obvious objections; a flat no ignores strong causal evidence.
+
+**The key move:** Specify the *channel*. Colonialism is not one thing — distinguish the slave trades (Nunn) from extractive colonial institutions (A&R) from forced-labour systems (Dell). Then ask whether the channel is path-dependent (compounding feedback) or persistence-via-transmission (inheritance without compounding).
+
+**Go-to mechanisms:** Elite capture / extractive equilibria · cultural transmission · institutional complementarity.
+
+**Go-to papers:** Nunn (2008) on slave trades; A&R (2005) on colonial institutions; Dell (2010) on the mita; A-H-R (2011) for the methodological template.
+
+**Strongest counter:** Selection — the societies that "selected into" the slave trade or extractive rule may have been weaker or poorer already. Nunn answers this with an instrument; you should still flag that the mechanism is partly inferred.
+
+::: {.fc-thesis}
+**Thesis shape:** "Colonialism explains a substantial part of the gap, but only once we name the channel — [slave trade / extractive institutions] — and show it operated through [mechanism], not through luck or pure geography."
+:::
+:::
+
+---
+
+## 3 · War vs. trade {#family-war-trade}
+
+::: {.family-card}
+**Typical phrasings:** "War has been more important than trade in pushing along development." · "Conflict, not commerce, built the modern state."
+
+**The trap:** Ranking the two as if they are independent. They are not — in the early-modern European story they are entangled.
+
+**The key move:** Show interaction. Voigtländer-Voth's "Three Horsemen" has war, plague and trade *jointly* spreading disease and breaking the Malthusian trap. A&R (2005) has Atlantic *trade* strengthening merchants — but only where prior institutions (shaped partly by war and state-building) allowed it. The honest answer is that war and trade co-produced development.
+
+**Go-to mechanisms:** Malthusian dynamics · credible commitment · institutional complementarity · critical junctures.
+
+**Go-to papers:** Voigtländer & Voth (2013); A&R (2005); North & Weingast (1989); Stasavage (2016) on war and state formation.
+
+**Strongest counter:** War is often purely destructive (most wars do not build state capacity). Concede that the development-positive cases are a selected subset, and specify the conditions under which war helped.
+
+::: {.fc-thesis}
+**Thesis shape:** "The ranking is the wrong question. War and trade were complementary causes of European development: [war channel] and [trade channel] reinforced each other through [mechanism]."
+:::
+:::
+
+---
+
+## 4 · Geography vs. institutions {#family-geography}
+
+::: {.family-card}
+**Typical phrasings:** "Geography is the fundamental cause of comparative development." · "Institutions, not geography, explain why nations are rich or poor."
+
+**The trap:** Picking one and ignoring that geography and institutions are historically linked.
+
+**The key move:** Distinguish geography's *direct* effect (climate, disease, soil productivity) from its *indirect* effect (geography shaped which institutions colonisers built). The reversal of fortune is the hinge: places rich in 1500 are poor now — geography did not flip, so a purely geographic story cannot explain the inversion.
+
+**Go-to mechanisms:** Elite capture / extractive equilibria · credible commitment · critical junctures.
+
+**Go-to papers:** A&R (2005) and the reversal-of-fortune logic; Dell (2010) as a within-country test holding geography near-constant; North & Weingast (1989) for the institutions channel.
+
+**Strongest counter:** Direct geographic channels are real — malaria burden, tropical agriculture, landlockedness (the Sachs position). Concede the direct channel; argue it cannot explain the reversal.
+
+::: {.fc-thesis}
+**Thesis shape:** "Geography matters mostly because it shaped institutions. The reversal of fortune shows a direct-geography story fails: the geographic endowment was stable while the income ranking inverted."
+:::
+:::
+
+---
+
+## 5 · Culture as explanation {#family-culture}
+
+::: {.family-card}
+**Typical phrasings:** "Culture explains why Europe rose and China did not." · "Values and beliefs are the deep cause of economic success."
+
+**The trap:** Either accepting culture as a vague catch-all, or dismissing it entirely.
+
+**The key move:** Insist on a *mechanism* for culture. Vague "European values" is not an argument. Cultural transmission with a specified content (Nunn's transmitted distrust; Voigtländer-Voth's persistent antisemitism) *is* an argument, because it is measurable and falsifiable. Landes makes the strong culturalist case; test it against whether the cultural trait can be measured and shown to persist.
+
+**Go-to mechanisms:** Cultural transmission · institutional complementarity.
+
+**Go-to papers:** Landes (2006) for the strong culturalist position; Nunn (2008) and Voigtländer-Voth (2013) for culture done rigorously; A&R as the institutionalist reply.
+
+**Strongest counter:** Culture is endogenous — it may be the *result* of economic outcomes, not the cause. And "culture" often cannot be measured, so culturalist claims risk being unfalsifiable.
+
+::: {.fc-thesis}
+**Thesis shape:** "Culture explains divergence only when it is given a concrete, measurable mechanism — transmitted [trait]. As an unspecified essence (Landes), it explains too much and predicts too little."
+:::
+:::
+
+---
+
+## 6 · Did X cause growth? {#family-did-x}
+
+::: {.family-card}
+**Typical phrasings:** "The printing press / universities / Atlantic trade caused economic growth." · "Evaluate the economic impact of [a specific innovation or institution]."
+
+**The trap:** Asserting impact from correlation. The whole difficulty is causal identification.
+
+**The key move:** Make the essay about *how we know*. Did the author use a natural experiment, an instrument, a discontinuity? Is there a pre-trend test? Cantoni-Yuchtman (papal schism + distance instrument), Dittmar (distance from Mainz), Dell (regression discontinuity) all show the toolkit. Evaluate the credibility of the identification, not just the size of the estimate.
+
+**Go-to mechanisms:** Increasing returns · institutional complementarity · network externalities.
+
+**Go-to papers:** Cantoni & Yuchtman (2014); Dittmar (2011); A&R (2005); Dell (2010) — chosen for their identification strategies.
+
+**Strongest counter:** The instrument may be invalid — distance from Mainz or Wittenberg could correlate with other growth factors. Engage the exclusion restriction directly.
+
+::: {.fc-thesis}
+**Thesis shape:** "X plausibly caused growth, and we can say so because [author] used [identification strategy] and the pre-trend test holds — but the estimate rests on [exclusion restriction], which is the weak point."
+:::
+:::
+
+---
+
+## 7 · Contingency & critical junctures {#family-contingency}
+
+::: {.family-card}
+**Typical phrasings:** "Small events at critical moments have large and lasting consequences." · "Timing and sequence determine institutional outcomes."
+
+**The trap:** Treating contingency as the same as randomness, or as the same as path dependence.
+
+**The key move:** Be precise with Pierson's vocabulary. A *critical juncture* is a brief window when the system is at a branching point; a contingent event then has outsized, lasting effects *because* increasing-returns feedback locks the branch in afterwards. Contingency without the lock-in mechanism is just noise. Stasavage's "no barbarian invasions, no democracy" is a critical-juncture argument done well.
+
+**Go-to mechanisms:** Critical junctures · increasing returns · institutional complementarity.
+
+**Go-to papers:** Pierson (2000) for the theory; Stasavage (2016) and North & Weingast (1989) for junctures (Germanic invasions, the Glorious Revolution); Voigtländer-Voth (2013) for the Black Death as a juncture.
+
+**Strongest counter:** Hindsight bias — it is easy to label any past event a "critical juncture" after the fact. Demand a mechanism and a pre-trend, not just a story.
+
+::: {.fc-thesis}
+**Thesis shape:** "Contingency matters, but only as the trigger at a critical juncture: the event mattered because [increasing-returns mechanism] locked the resulting path in. Without that mechanism the same event would have washed out."
+:::
+:::
+
+---
+
+## 8 · Reversal of fortune {#family-reversal}
+
+::: {.family-card}
+**Typical phrasings:** "Formerly prosperous regions are now among the poorest." · "Explain the inversion of the global income ranking since 1500."
+
+**The trap:** Reaching for geography or culture, both of which are roughly stable and so cannot explain a *reversal*.
+
+**The key move:** A reversal is a near-decisive argument *for* institutions and *against* stable factors. Where pre-colonial societies were dense and prosperous, colonisers found it profitable to build *extractive* institutions (capture an existing surplus); where they were sparse, settlers built *inclusive* institutions. The institutional path then compounded. The reversal is the fingerprint of an institutional cause.
+
+**Go-to mechanisms:** Elite capture / extractive equilibria · critical junctures · credible commitment.
+
+**Go-to papers:** A&R (2005) and the reversal logic; Dell (2010); North & Weingast (1989).
+
+**Strongest counter:** The reversal may be specific to colonised regions and not a universal law; and measurement of 1500 prosperity (urbanisation, population density) is rough.
+
+::: {.fc-thesis}
+**Thesis shape:** "The reversal is the strongest available evidence for institutions: stable factors (geography, culture) cannot invert a ranking. Only a cause that itself changed — the institutions colonisers imposed — can."
+:::
+:::
+
+---
+
+## 9 · Does history matter? {#family-history}
+
+::: {.family-card}
+**Typical phrasings:** "Historical events have no lasting effect on present-day outcomes." · "The deep past is irrelevant to modern development." · "History is destiny."
+
+**The trap:** Lumping all "history matters" claims together. The examiner is testing whether you can distinguish *types* of persistence.
+
+**The key move:** Separate two species of "history matters". **Path dependence** (Pierson, Saxenian, Arthur) works through increasing-returns feedback — each step raises the cost of reversal, so the system compounds. **Persistence via transmission** (Nunn, Voigtländer-Voth, A-H-R) works through inheritance without compounding — a trait or a destroyed social structure is passed down, but nothing makes reversal progressively harder. Both refute "history is irrelevant"; they have different policy implications (path-dependent systems can be re-engineered; transmission-persistence needs generational change). Conflating them is a 2:1; separating them is a first.
+
+**Go-to mechanisms:** Increasing returns · cultural transmission · institutional complementarity.
+
+**Go-to papers:** Pierson (2000); Nunn (2008); Voigtländer-Voth (2013); A-H-R (2011); Saxenian (1994).
+
+**Strongest counter:** Some apparent persistence is spurious — driven by an omitted variable that is itself stable. Demand the natural experiment or discontinuity that rules this out.
+
+::: {.fc-thesis}
+**Thesis shape:** "History clearly matters — but the essay's value is in distinguishing path dependence (compounding feedback) from persistence-via-transmission (inheritance). The prompt's [case] is the [first / second] kind, which means [implication]."
+:::
+:::
+
+---
+
+## 10 · Institutions & growth {#family-institutions}
+
+::: {.family-card}
+**Typical phrasings:** "Institutions are the fundamental cause of long-run economic growth." · "Good institutions explain why some nations prosper and others do not." · "Property rights, not resources, make nations rich."
+
+**The trap:** Treating "institutions" as a vague good thing, and arguing in a circle — rich countries have good institutions, and we know institutions are good because rich countries have them.
+
+**The key move:** Specify *which* institutions and *which mechanism*. Not "good institutions" but constraints on the executive, secure property rights, credible commitment. Then separate the *proximate* cause (institutions today) from the *fundamental* cause (what determined those institutions). North-Weingast's capital-market evidence is powerful precisely because it pins the mechanism down and measures it.
+
+**Go-to mechanisms:** Credible commitment · elite capture · institutional complementarity.
+
+**Go-to papers:** North & Weingast (1989) on credible commitment; A&R (2005) on inclusive vs. extractive institutions; A&R (2000) on the franchise; Cantoni & Yuchtman (2014) on legal institutions.
+
+**Strongest counter:** Institutions are endogenous — they may be the *result* of growth rather than its cause, or both may be driven by something deeper (geography, culture). Reverse causation and circularity are the central threats; the defence is a credible identification strategy that fixes the direction of causation.
+
+::: {.fc-thesis}
+**Thesis shape:** "Institutions are a fundamental cause of growth, but the claim only holds once we name the specific institution — [credible commitment / constraints on the executive] — and use [identification strategy] to show it causes growth rather than merely accompanying it."
+:::
+:::

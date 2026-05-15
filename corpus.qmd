@@ -1,0 +1,230 @@
+---
+title: "Full Knowledge Corpus"
+description: "Ian's reading companion: verbatim Saxenian quotes, theoretical scaffolding, and analytical frames"
+---
+
+::: {.callout-warning}
+## Citation rules
+Anything in **quotation marks with a page number** = verbatim text that can be cited directly. Everything else is paraphrase/summary — your essay prose must be your own. Do not paste any of this text into your essay without rewriting it completely in your own voice.
+:::
+
+[Full Google Doc (original version) →](https://docs.google.com/document/d/1gwBv_2BMxXDn8ZjUcxGWFGQQbi3KHNqH4rud87T9Ch0/edit)
+
+---
+
+## Part 1 — The essay question and the analytical trap
+
+**Most likely prompts:**
+
+1. "Only chance can explain why some countries/regions have done well economically while others have not."
+2. "Colonialism can explain why countries in sub-Saharan Africa currently have lower incomes per capita than countries in western Europe."
+
+### The trap
+
+The temptation is to treat either prompt as a binary — either chance, or determinism; either colonialism explains everything, or it explains nothing.
+
+**That dichotomy is false.** Path-dependence theory is precisely the framework that dissolves it: small, contingent events get amplified by self-reinforcing mechanisms — increasing returns, network externalities, learning effects, switching costs, institutional complementarities — into large and durable inequalities. Chance events are *necessary* but not *sufficient* for divergent outcomes.
+
+> **Path dependence is *how* chance produces non-chance outcomes.**
+
+If chance events were not amplified by increasing returns, they would wash out. They don't — and that's the whole question.
+
+---
+
+## Part 2 — Saxenian verbatim quotes by argument
+
+All quotes are from Saxenian, *Regional Advantage* (Harvard University Press, 1994; 1996 paperback). Page numbers = printed book pages. Cite as: (Saxenian, 1994, p. X).
+
+### 2.1 The thesis: two industrial systems with comparable starting points
+
+::: {.keyquote}
+"During the 1970s Northern California's Silicon Valley and Boston's Route 128 attracted international acclaim as the world's leading centers of innovation in electronics. Both were celebrated for their technological vitality, entrepreneurship, and extraordinary economic growth. **With common origins in university-based research and postwar military spending, the two were often compared.**"
+<cite>Saxenian (1994, p. 1)</cite>
+:::
+
+::: {.keyquote}
+"**Why has Silicon Valley adapted successfully to changing patterns of international competition while Route 128 appears to be losing its competitive edge? Despite similar origins and technologies, these two regions evolved fundamentally distinct industrial systems after World War II.** Their different responses to the crises of the 1980s revealed differences in productive organization whose significance had been unrecognized during the rapid growth of earlier decades — or had been seen simply as superficial disparities between 'laid back' California and the more 'buttoned up' East Coast. Far from superficial, these differences illustrate the importance of the local determinants of industrial adaptation."
+<cite>Saxenian (1994, p. 2)</cite>
+:::
+
+::: {.keyquote}
+"Although the two regions employed workforces of roughly the same size in 1975, between 1975 and 1990 Silicon Valley firms generated some 150,000 net new technology-related jobs — triple the number created on Route 128."
+<cite>Saxenian (1994, p. 2)</cite>
+:::
+
+### 2.2 The two systems defined
+
+**Silicon Valley — network-based:**
+
+::: {.keyquote}
+"Silicon Valley has a regional network–based industrial system that promotes collective learning and flexible adjustment among specialist producers of a complex of related technologies. The region's dense social networks and open labor markets encourage experimentation and entrepreneurship. Companies compete intensely while at the same time learning from one another about changing markets and technologies through informal communication and collaborative practices; and loosely linked team structures encourage horizontal communication among firm divisions and with outside suppliers and customers. **The functional boundaries within firms are porous in a network system, as are the boundaries between firms themselves and between firms and local institutions such as trade associations and universities.**"
+<cite>Saxenian (1994, pp. 2–3)</cite>
+:::
+
+**Route 128 — independent firm-based:**
+
+::: {.keyquote}
+"The Route 128 region, in contrast, is dominated by a small number of relatively integrated corporations. Its industrial system is based on independent firms that internalize a wide range of productive activities. **Practices of secrecy and corporate loyalty govern relations between firms and their customers, suppliers, and competitors, reinforcing a regional culture that encourages stability and self-reliance.** Corporate hierarchies ensure that authority remains centralized and information tends to flow vertically. The boundaries between and within firms and between firms and local institutions thus remain far more distinct in this independent firm–based system."
+<cite>Saxenian (1994, pp. 3–4)</cite>
+:::
+
+### 2.3 The self-reinforcing dynamic (path dependence in everything-but-name)
+
+::: {.keyquote}
+"**But the concepts of agglomeration and external economies cannot explain why clusters of specialized technical skill, suppliers, and information produced a self-reinforcing dynamic of increasing industrial advance in Silicon Valley while producing stagnation and decline along Route 128.**"
+<cite>Saxenian (1994, p. 6)</cite>
+:::
+
+::: {.keyquote}
+"It is helpful to think of a region's industrial system as having three dimensions: **local institutions and culture, industrial structure, and corporate organization**."
+<cite>Saxenian (1994, p. 7)</cite>
+:::
+
+::: {.keyquote}
+"**A region's culture is not static, but rather is continually reconstructed through social interaction.**"
+<cite>Saxenian (1994, p. 7)</cite>
+:::
+
+::: {.keyquote}
+"**Differing combinations of the three dimensions of an industrial system are possible, although they tend, in practice, to become mutually reinforcing components in coherent regional economies.**"
+<cite>Saxenian (1994, p. 8) — the explicit increasing-returns/lock-in claim</cite>
+:::
+
+### 2.4 Lock-in revealed by rapid technological change
+
+::: {.keyquote}
+"**In a network-based industrial system like that in Silicon Valley, the region — if not all the firms in the region — is organized to adapt continuously to fast-changing markets and technologies. The system's decentralization encourages the pursuit of multiple technical opportunities through spontaneous regroupings of skill, technology, and capital.**"
+<cite>Saxenian (1994, p. 9)</cite>
+:::
+
+::: {.keyquote}
+"The independent firm-based industrial system flourished in an environment of market stability and slow-changing technologies because its leading producers benefited from the advantages of scale economies and market control. **It has been overwhelmed, however, by changing competitive conditions. Corporations that invested in dedicated equipment and specialized worker skills find themselves locked in to obsolete technologies and markets, while hierarchical structures limit their ability to adapt quickly as conditions change.**"
+<cite>Saxenian (1994, p. 9)</cite>
+:::
+
+### 2.5 The Fairchild genealogy (spinoff mechanism)
+
+::: {.keyquote}
+"A poster of the Fairchild family tree, showing the corporate genealogy of the scores of Fairchild spin-offs, hangs on the walls of many Silicon Valley firms."
+<cite>Saxenian (1994, p. 31)</cite>
+:::
+
+::: {.keyquote}
+"Thirty-one semiconductor firms were started in Silicon Valley during the 1960s, and the majority traced their lineage to Fairchild. Only five of the forty-five independent semiconductor firms started in the United States between 1959 and 1976 were located outside of Silicon Valley."
+<cite>Saxenian (1994, p. 26)</cite>
+:::
+
+### 2.6 Route 128's failure to adapt
+
+::: {.keyquote}
+"I had lots of opportunities to leave, but I never took them seriously."
+<cite>Honeywell engineer, quoted in Saxenian (1994, p. 63)</cite>
+:::
+
+### 2.7 Can institutions change? (1996 preface)
+
+::: {.keyquote}
+"Cultures and institutions are not static, they are continually created and recreated through conflict and struggle as well as routines, habits, and practices. As a native of the Boston area, I may wish that the Route 128 region turns itself around quickly; as a scholar, I know that it is likely to take decades to overcome the management practices, culture, and institutions that have hindered the region in the past."
+<cite>Saxenian (1996 preface, p. ix)</cite>
+:::
+
+### 2.8 Why failed imitations fail
+
+::: {.keyquote}
+"The success of Silicon Valley has sparked attempts to imitate its model elsewhere, from the Research Triangle in North Carolina to Sophia Antipolis in France and Tsukuba Science City in Japan. These regions have been built on the assumption that assembling the same physical and institutional inputs will produce the same outputs. The experience of these regions, however, suggests that the institutional infrastructure of a regional economy is not easily transplanted or imitated."
+<cite>Saxenian (1994, p. 165)</cite>
+:::
+
+---
+
+## Part 3 — Theoretical scaffolding
+
+### Arthur (1989) — the formal model
+
+**Key properties of increasing-returns systems:**
+
+1. **Non-predictability** — Ex-ante knowledge cannot predict which equilibrium is selected. Early adopter choices, not technology quality, determine outcomes.
+2. **Inflexibility** — As a technology gains adoption, reversing becomes costlier. The path narrows.
+3. **Non-ergodicity** — Historical small events are not averaged away. Early accidents permanently shape the outcome.
+4. **Potential inefficiency** — The selected technology may be inferior to alternatives not adopted.
+
+**The mechanism:** If technology A and B both show increasing returns, an early run of adopters choosing A (by chance) improves A's performance, making A more attractive, leading to more A-adoption... until B is locked out entirely.
+
+### Pierson (2000) — political increasing returns
+
+Pierson adapts Arthur's model to politics and explains why political systems are *especially* prone to path dependence:
+
+- Political institutions are not priced in markets → no arbitrage mechanism to correct inefficiencies
+- Large setup costs for political organisations → high returns to staying on the current path
+- Actors *actively work to lock in* their advantageous arrangements
+- Political actors face a short time horizon (elections) but deal in long-run institutional commitments → temporal mismatch amplifies lock-in
+
+**Critical junctures:** Moments when small contingent events tip systems at branching points. Once the branch is taken, subsequent events compound the initial choice.
+
+### Katz & Shapiro (1985) — network externalities
+
+Three sources of positive consumption externalities in networks:
+
+1. **Direct effects:** telephone, data networks — more users = more connections
+2. **Indirect (hardware-software) effects:** more hardware users → more software supply → each hardware user benefits
+3. **Postpurchase service effects:** larger installed base → denser service network → each owner benefits
+
+**The tipping dynamic:** Coordination beliefs become self-fulfilling. If everyone expects standard A to win, everyone adopts A, and A wins. Small early advantages in expectation-formation can tip the market.
+
+---
+
+## Part 4 — Supporting empirical cases on the syllabus
+
+### A&R Atlantic Trade (2005) — colonial institutions
+
+**The mechanism:** Initial political institutions (strong vs. weak monarchy) determined *who captured the gains* from Atlantic trade. Weak monarchies → merchant power → property-rights demands → inclusive institutions → growth. Strong monarchies → Crown capture → extractive institutions → stagnation.
+
+**Why it's path-dependent:** The initial institutional configuration (before 1500) determined the trajectory of the following three centuries. Small differences in pre-existing institutions → massive divergence in long-run outcomes. Elite capture is the lock-in mechanism.
+
+### Nunn (2008) — slave trade persistence
+
+**Mechanism:** Slave raids created intertribal conflict and distrust within Africa. Distrust transmitted across generations via cultural inheritance (parents teaching children not to trust outsiders). The institution of the slave trade is long gone, but its cultural legacy persists.
+
+**Distinction from PD:** No compounding feedback. Just inheritance. Reversal requires generational change, not breaking feedback loops.
+
+### Voigtländer-Voth (2013) — plague and urbanisation
+
+**Mechanism:** Black Death shock → higher wages → Engel's Law demand shift → urbanisation → disease-dense cities → higher mortality → maintained high wages. A new, higher-wage steady state, maintained by the urban mortality rate itself.
+
+**Path-dependence structure:** The initial shock (plague) triggered a transition between multiple possible steady states. Once in the new steady state, self-reinforcing demographic dynamics maintained it. Reversal would require another massive population shock.
+
+---
+
+## Part 5 — Modern evidence (2010–2026)
+
+**Silicon Valley's persistence:**
+- Held 40–57% of US venture capital through the 2010s and 2020s
+- 2020–2023 "Austin/Miami tech exodus" reversed by 2025 — founders returned or companies moved back
+- AI boom (2022–present) *intensified* SF/SV clustering: OpenAI, Anthropic, Scale AI, Character, Inflection, Google DeepMind all headquartered in SF/SV
+- GenAI talent, data, compute, VC relationships all agglomerate in the same 50-mile corridor
+
+**Failed top-down imitations:**
+- Skolkovo (Russia, $4B+ investment): near-zero unicorn output
+- Cyberjaya (Malaysia): became a call-centre cluster, not a tech hub
+- Silicon Roundabout (London): genuine cluster, but at far smaller scale than SV — suggests partial imitation is possible at reduced scale when some enabling conditions exist
+
+**Implication:** Rapid technological change (AI is the most disruptive technology of the 21st century so far) has *reinforced* rather than dissolved regional path dependence. This is exactly what Saxenian predicts.
+
+---
+
+## Part 6 — Ready-made analytical frames
+
+### Frame 1: The false dichotomy (for "only chance" prompt)
+> The prompt sets up a binary: either chance explains divergence, or structure does. Path dependence occupies a third position: chance events are necessary but not sufficient; their effects are amplified by self-reinforcing mechanisms into durable inequalities. An answer that dissolves the false dichotomy, rather than picking a side in it, is always stronger.
+
+### Frame 2: Critical juncture + lock-in
+> Identify the critical juncture (contingent event + branching point), name the lock-in mechanism (increasing returns / network externalities / institutional complementarity), and show how subsequent events compounded rather than reversed the initial trajectory.
+
+### Frame 3: Mechanism specificity
+> Don't say "path dependence explains X." Say *which mechanism* of path dependence: increasing returns (Arthur), network externalities (Katz-Shapiro), spinoff genealogy (Klepper), institutional complementarity (Pierson/Saxenian), elite capture (A&R), or cultural transmission (Nunn/V-V). Specificity is what separates 2:1 from first-class answers.
+
+### Frame 4: Scale appropriateness
+> A&R-style determinism works well at country-scale and century-timeframes. Pierson-Saxenian contingency works better at regional-scale and decade-timeframes. Choosing the right scale for your argument avoids the mistake of claiming contingency explains everything (it doesn't) or structure explains everything (it doesn't either).
+
+### Frame 5: Persistence vs. path dependence
+> Distinguish them explicitly. Path dependence requires compounding feedback (Pierson's increasing returns). Persistence via transmission (Nunn, V-V, A-H-R) is real and important but operates differently. This distinction earns marks because most students conflate them.

@@ -1,0 +1,160 @@
+---
+title: "Worked Examples"
+subtitle: "The method applied end-to-end — seven argument structures for two real prompts"
+---
+
+::: {.callout-warning}
+## Your words, not the site's
+These are *argument skeletons and analytical moves*, not prose to copy. KCL's minimal-AI-use policy means your essay sentences must be your own. Verbatim quotes (with page numbers) are fine.
+:::
+
+This page shows the [Argument Builder method](../argument-builder.qmd) worked through on two prompts that have actually appeared in this module. Each "seam" below is a place where the literature is in genuine tension — and each is a ready-made spine for an essay. Treat them as demonstrations: once you see the method applied, you can run it on any prompt using the [Prompt Families](../prompt-families.qmd) and the [Evidence Bank](../evidence-bank.qmd).
+
+---
+
+## The two prompts these examples address
+
+::: {.callout-note}
+**Colonialism prompt (2023–24):** "Colonialism can explain why countries in sub-Saharan Africa currently have lower incomes per capita than countries in western Europe." — Evaluate.
+:::
+
+::: {.callout-note}
+**"Only chance" prompt (earlier years):** "Only chance can explain why some countries have done well economically while others have not." — Evaluate.
+:::
+
+**One seam = one essay.** Don't try to use all seven. Pick one as your spine and develop it with precision.
+
+| Seam | Core move | Prompt family | Best for |
+|------|-----------|---------------|----------|
+| [A1](#seam-a1) | Saxenian + Klepper = substrate + mechanism | Luck vs. structure | "only chance" |
+| [A2](#seam-a2) | Persistence ≠ path dependence | Does history matter? | any persistence claim |
+| [A3](#seam-a3) | The Schumpeter-Saxenian paradox | Contingency | "only chance" / technology |
+| [A4](#seam-a4) | The Liebowitz-Margolis critique | Luck vs. structure | sceptic position |
+| [A5](#seam-a5) | Rapid change exposes lock-in | Does history matter? | "only chance" / modern evidence |
+| [**A6**](#seam-a6) | **The dichotomy is false (meta-move)** | Luck vs. structure | **"only chance" — highest leverage** |
+| [A7](#seam-a7) | A&R determinism vs. Pierson contingency | Geography vs. institutions | colonialism / scale |
+
+---
+
+## Seam A1 — Saxenian and Klepper: substrate and mechanism {#seam-a1}
+
+::: {.seam-card}
+### The tension
+Saxenian explains Silicon Valley's persistence through *culture and networks* (open labour markets, cross-firm trust, university permeability). Klepper's work on Detroit and Akron argues regional persistence is mechanically explained by *firm genealogy*: employees of incumbents leave to found spinoffs nearby. Klepper's challenging finding — firms inside a cluster don't outperform startups from outside — suggests Marshallian agglomeration externalities aren't doing the work.
+
+### The resolution
+Treat them as **substrate and mechanism**. Klepper supplies the *transmission channel* (who founds where); Saxenian supplies the *enabling conditions* (high mobility norms, operator-VCs, cross-firm gossip) that make spinning out feasible. On Route 128, identical genealogy potential was *inhibited* by secrecy, long tenure and conservative VC. Saxenian's culture is *necessary* for Klepper's mechanism to operate.
+
+### What to cite
+Saxenian (1994, p. 31) — the Fairchild family tree poster. Saxenian (p. 26) — 31 semiconductor firms, majority from Fairchild. Pierson (2000) for the increasing-returns framing.
+
+### The payoff
+Converting an apparent head-to-head into a unified explanation. Graders reward this move.
+:::
+
+---
+
+## Seam A2 — Persistence is not the same as path dependence {#seam-a2}
+
+::: {.seam-card .seam-best}
+### The tension
+Pierson (Week 4), Nunn (Week 7) and Voigtländer-Voth (Week 3) are often grouped as "history matters" papers. They shouldn't be — they describe different mechanisms.
+
+### The distinction
+**Path dependence** (Pierson, Saxenian, Arthur) works through *increasing-returns feedback* — each step makes reversal costlier; the system compounds.
+
+**Persistence via transmission** (Nunn, Voigtländer-Voth, A-H-R Week 10) works through *inheritance without compounding* — parents teach children distrust, or a community is permanently destroyed. No feedback loop makes change progressively harder; there is just generational transfer.
+
+### Why it matters
+The mechanisms have different policy implications. Path-dependent systems can in principle be re-engineered (Saxenian, 1994, p. 162). Transmission-persistence systems need generational change. **A 2:1 conflates them; a first separates them.**
+
+### What to cite
+Pierson (2000, p. 251) for the definition. Nunn (2008) for slave-trade persistence. Voigtländer-Voth (2013) for antisemitism-via-memory. A-H-R (2011) for the Holocaust.
+:::
+
+---
+
+## Seam A3 — The Schumpeter-Saxenian paradox {#seam-a3}
+
+::: {.seam-card}
+### The tension
+Schumpeter (1943) says capitalism's distinctive feature is the ceaseless replacement of incumbents by innovators. If rapid technological change is the norm, path-dependent regional advantages should be *destroyed*. Yet Saxenian observes the opposite: rapid change in the 1980s *strengthened* Silicon Valley and *revealed* Route 128's lock-in.
+
+### The resolution
+Separate *firm-level* creative destruction from *regional* path dependence. The Fairchild family tree is creative destruction at the firm level — Fairchild destroyed, replaced by Intel, AMD, LSI Logic. But the *region* persisted; each spinoff generation deepened the network. Route 128 had *less* firm-level destruction (DEC, Wang held on too long) and lost the region. Schumpeter's mechanism, at the firm level, *reinforces* Saxenian's regional path dependence.
+
+### Key passage
+> "Corporations that invested in dedicated equipment and specialized worker skills find themselves locked in to obsolete technologies and markets, while hierarchical structures limit their ability to adapt quickly as conditions change." (Saxenian, 1994, p. 9)
+
+### Post-2010 confirmation
+OpenAI, Anthropic, Scale AI — all in San Francisco. The most rapid technological change of recent decades *concentrated* in Silicon Valley rather than dispersing.
+:::
+
+---
+
+## Seam A4 — Liebowitz-Margolis: how serious is the critique? {#seam-a4}
+
+::: {.seam-card}
+### The tension
+Liebowitz & Margolis (1990, 1995) argue genuine third-degree lock-in is empirically rare because markets arbitrage it away. Their target: QWERTY. If Dvorak were superior, an entrepreneur could train a Dvorak workforce and profit. That this hasn't happened suggests the lock-in is illusory.
+
+### The resolution
+Concede on consumer-technology standards (individual switching is viable) and argue Saxenian's mechanisms are immune to the arbitrage argument. Silicon Valley's path dependence runs through (1) cultural norms about labour mobility, (2) operator-VC funding architectures built over decades, (3) university-firm permeability (Stanford Industrial Park since 1951), (4) supplier-ecosystem complementarities. None is arbitrageable by a single entrepreneur. The critique narrows the *domain* of path dependence; it doesn't dissolve it for institutional-regional cases.
+
+### What to cite
+Arthur (1989) for the formal model. Saxenian (1994, pp. 2–8) for the non-arbitrageable institutional mechanisms.
+:::
+
+---
+
+## Seam A5 — Rapid technological change exposes, not breaks, path dependence {#seam-a5}
+
+::: {.seam-card}
+### The tension
+A naive reading predicts rapid technological change should *break* path-dependent advantages by clearing incumbents and opening space for new geographies. The 2020–2023 Austin/Miami tech exodus looked like a real-time test.
+
+### The resolution
+Rapid change does the *opposite*: it **exposes** lock-in. In stable times Route 128's vertical integration was an advantage; in volatile times a liability. The lock-in was always there; volatility revealed it. The 2020–2023 dispersion reversed by 2025; AI clustering concentrated *more* tightly in San Francisco.
+
+### The strongest version
+Rapid change is the *test* of which path-dependent system fits its era. Saxenian's network system fit the 1980s shift to networking and PCs; Route 128's hierarchy did not. Either way, path dependence is the explanatory frame, not the casualty.
+
+### Saxenian on this directly
+> "As a native of the Boston area, I may wish that the Route 128 region turns itself around quickly; as a scholar, I know that it is likely to take decades to overcome the management practices, culture, and institutions that have hindered the region in the past." (1996 preface, p. ix)
+:::
+
+---
+
+## Seam A6 — The prompt's dichotomy is false {#seam-a6}
+
+::: {.seam-card .seam-best}
+### The meta-move (highest leverage for the "only chance" prompt)
+The prompt treats chance and structural explanation as opposites. They are not. **Path dependence is precisely the framework in which chance events get amplified, through self-reinforcing mechanisms, into large and durable inequalities.** Chance is necessary (the spark) but not sufficient (the kindling must be there). Without amplifying mechanisms — increasing returns, network externalities, spinoff genealogy, institutional complementarity — chance events wash out.
+
+### How to open your essay
+Reframe the prompt before answering it. Argue that "only chance" and "structural determinism" are not the only options; path dependence occupies a third position.
+
+### The Saxenian illustration
+Identical chance events (Shockley's move to Palo Alto, MIT spinoffs in Boston) produced wildly different outcomes because the surrounding industrial systems amplified them differently. Same spark; different kindling.
+
+### What to cite
+Pierson (2000, p. 251) — "large consequences may result from relatively small or contingent events." Arthur (1989) — the formal model. Saxenian (1994, pp. 1–8) — the empirical case.
+:::
+
+---
+
+## Seam A7 — A&R determinism vs. Pierson contingency {#seam-a7}
+
+::: {.seam-card}
+### The tension
+A&R (Weeks 1, 8, 10) offer a relatively *deterministic* framework — geography, colonial origins and elite power dynamics drive everything. Pierson and Saxenian foreground contingency: small events at critical junctures get amplified into durable trajectories.
+
+### The resolution
+These operate at **different scales**. A&R's determinism works at the *country* scale and *century* timeframes — fundamentals swamp contingency. Pierson-Saxenian contingency works at the *regional* scale and *decade* timeframes — fundamentals are equalised, so contingency has room to matter. Both can be true; they answer questions at different levels of aggregation.
+
+### Application to the colonialism prompt
+For the colonialism prompt (about *countries*), A&R-style institutional persistence is the directly relevant frame. Saxenian gets cited as a within-country case showing that even when fundamentals are equalised, *organisational choices* compound into divergent outcomes — reinforcing the persistence point without displacing the country-level evidence.
+
+### What to cite
+A&R (2005, Week 1) for the Atlantic-trade mechanism. Nunn (2008, Week 7) for Africa-specific persistence. Pierson (2000) for contingency at critical junctures. Saxenian as supporting illustration.
+:::

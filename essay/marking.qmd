@@ -1,0 +1,100 @@
+---
+title: "Marking Criteria"
+description: "KCL 6SSPP363 grade descriptors, assessment modes, and practical advice"
+---
+
+[Full criteria PDF in Drive →](https://drive.google.com/file/d/1BsLNXkktUDqnfI04g9ehWdtmsFJfApTm/view)
+
+---
+
+## Assessment modes
+
+| Element | Weight | Notes |
+|---------|--------|-------|
+| Midterm essay | **40%** | Max 1,000 words. Footnotes count. References do not. Each graph/table = 50 words. |
+| Exam | **60%** | — |
+
+---
+
+## Four assessment criteria
+
+### 1. Clarity of Communication
+Good essays are **consistently clear** on what they are arguing and **well-organised** in structuring the discussion.
+
+Weaker essays are vague, hard to understand, scattered, or "messy" in laying out the overall argument.
+
+*Practical tip:* State your thesis explicitly in the first paragraph. Every paragraph should have a clear topic sentence. Proof-read.
+
+---
+
+### 2. Analysis and Argument
+Good essays offer **deep and broad analysis** that addresses the question systematically. They provide arguments **substantiated by evidence**, anticipate counter-arguments, and explain why those counter-arguments do not undermine the thesis.
+
+Weaker essays fail to justify arguments in detail, are overly simplistic or superficial, or are too narrow (only covering one aspect of the question).
+
+*Practical tip:* For every claim you make, ask "so what?" and "but couldn't someone argue...?" Answer both questions.
+
+---
+
+### 3. Knowledge
+Good essays demonstrate **understanding of important relevant knowledge** — the historical episodes, the data and methods, and the key assumptions.
+
+Weaker essays show that the student has not carefully revised the key topics and ideas from lectures/seminars.
+
+*Practical tip:* Use specific paper names, years, and page numbers where relevant. Show you've read the material, not just the abstracts.
+
+---
+
+### 4. Independent and Critical Thinking
+Good essays demonstrate **independent and critical thinking** — identifying strengths and weaknesses in different arguments, not merely restating what the readings say.
+
+Weaker essays rest heavily on reproducing or restating the arguments from readings or lectures.
+
+*Practical tip:* The [Worked Examples](seams.qmd) and the [Evidence Bank](../evidence-bank.qmd) counter-arguments are designed to help you take a *position* in an ongoing academic debate, rather than just summarising it.
+
+---
+
+## Grade descriptors
+
+| Grade | % | Description |
+|-------|---|-------------|
+| **First** | 70+ | Excellent understanding of relevant topics; no or very minor mistakes. Argument expressed clearly and precisely, developed systematically, with precise account of assumptions and possible challenges. |
+| **Upper Second (2:1)** | 60–69 | Good knowledge and understanding. Clear argument running throughout, going beyond mere assertion or repetition. Engages critically with readings, provides plausible defence while describing weaknesses. |
+| **Lower Second (2:2)** | 50–59 | Adequate understanding with some notable mistakes or gaps. Engages with some key readings but not in detail. May lack coherent argument; conclusions may not follow logically. |
+| **Third** | 40–49 | Some evidence of engagement with relevant literature, but only general understanding. May be poorly referenced or lack structure. Relies on description rather than analysis. |
+| **Fail** | <40 | Very basic knowledge. Little evidence of having read or understood the relevant literature. Little detailed argument development. |
+
+---
+
+## Word count rules
+
+- **Maximum:** 1,000 words
+- **Footnotes:** count toward the total
+- **References/bibliography:** do *not* count
+- **Each graph or table:** counts as 50 words
+- You will **not** be penalised for submitting below the word limit
+
+---
+
+## Practical advice (Ian's notes)
+
+**At 1,000 words, structure is everything.** You have roughly:
+
+- ~100 words: Introduction + thesis statement
+- ~150 words: Theoretical framework (Pierson / Arthur / path dependence concept)
+- ~400 words: Main empirical argument (pick *one or two* cases from the syllabus and develop them carefully)
+- ~200 words: Handling the counter-argument or the prompt's implicit challenge
+- ~100 words: Conclusion
+
+**Do not try to cite every paper.** Four to six papers cited *well* is better than twelve papers cited superficially. The marking criteria reward depth and analysis over breadth.
+
+**The prompt says "evaluate."** This means you must take a clear position — yes/no/qualified — and defend it. Do not just describe what different authors say. Tell the reader what *you think*, why, and what you'd need to see to change your mind.
+
+---
+
+## Past essay examples
+
+Two past essays are available in Drive for reference. Read them critically — note what works and what doesn't, using the criteria above as your guide.
+
+- [Essay answers 1 (X25099, 2017)](https://drive.google.com/file/d/19nG5Sbvz1U3SvGvVQwzAGE3kyuEyTh6q/view) — on war vs. trade; ~3,287 words (this was a 3,000-word version of the assignment)
+- [Essay answers 2 (X20660, 2017)](https://drive.google.com/file/d/1JkwMN8t3u0iZhwYisGnTRyZiru1_EWDQ/view) — alternative approach

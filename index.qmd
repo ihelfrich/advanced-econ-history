@@ -1,0 +1,90 @@
+---
+title: "Advanced Topics in Economic History"
+subtitle: "An argument-construction toolkit for KCL 6SSPP363 — for any essay or exam prompt"
+page-layout: full
+toc: false
+---
+
+::: {.callout-tip}
+## What this site is for
+This is **not** a set of pre-written answers. It is a tool for **building your own argument** when you are handed a prompt — any prompt — in this module. Decode the question, search for the building blocks, assemble them, and write. You do the writing; the site helps you find and structure the material fast.
+:::
+
+---
+
+## The workflow — got a prompt?
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-3}
+### 1 · Decode it
+Go to the **[Argument Builder](argument-builder.qmd)**. Work out what the prompt is *really* asking — the hidden claim, the false dichotomy, the unit and timescale.
+:::
+
+::: {.g-col-12 .g-col-md-3}
+### 2 · Recognise it
+Open **[Prompt Families](prompt-families.qmd)**. Almost every 6SSPP363 prompt belongs to one of ten recognisable types. Each has a known playbook.
+:::
+
+::: {.g-col-12 .g-col-md-3}
+### 3 · Search the parts
+Use the **[Evidence Bank](evidence-bank.qmd)** — filter claims, mechanisms, evidence and counter-arguments by theme. This is where composite searches build your argument.
+:::
+
+::: {.g-col-12 .g-col-md-3}
+### 4 · Assemble & write
+Pick one spine, two or three mechanisms, your best cases, and a counter-argument. Structure to 1,000 words. The words are yours.
+:::
+
+:::
+
+---
+
+## Two ways to search
+
+| Tool | Use it for |
+|------|-----------|
+| 🔎 **Site search** (top-right magnifier) | Keyword lookup across *every* page — an author, a concept, a phrase from a reading. |
+| 🎛️ **[Evidence Bank](evidence-bank.qmd)** faceted filter | Composite searches — combine a *theme* + a *mechanism* + a *prompt family* to surface exactly the argument components you need. |
+
+---
+
+## Start here
+
+| | |
+|---|---|
+| 🧭 [**Argument Builder**](argument-builder.qmd) | The six-step method for turning any prompt into a structured essay |
+| 🎛️ [**Evidence Bank**](evidence-bank.qmd) | Interactive, filterable bank of ~50 argument components — claims, mechanisms, evidence, counters |
+| 🗂️ [**Prompt Families**](prompt-families.qmd) | Ten recurring prompt types, each with a trap, a reframe, go-to papers, and a counter |
+| 📚 [**Core Readings**](readings/core.qmd) | All ten weekly papers — abstracts, key arguments, quotes, Drive links |
+| 📎 [**Additional Readings**](readings/additional.qmd) | Arthur, Katz-Shapiro, Dittmar, Cantoni, Saxenian, Schumpeter, Dell, and more |
+| 🗺️ [**Concepts & Mechanisms**](concepts.qmd) | The mechanism map — how chance, amplifiers and lock-in connect |
+| ✍️ [**Worked Examples**](essay/seams.qmd) | The method applied end-to-end to two real prompts |
+| 📋 [**Marking Criteria**](essay/marking.qmd) | Grade descriptors, word-count rules, structural advice |
+| 📖 [**Full Corpus**](corpus.qmd) | Verbatim Saxenian quotes, theory summaries, modern evidence |
+
+---
+
+## The reading list at a glance
+
+| Week | Author(s) | Year | Short title | Core themes |
+|------|-----------|------|-------------|-------------|
+| 1 | Acemoglu, Johnson & Robinson | 2005 | Rise of Europe: Atlantic Trade | Institutions · colonialism · trade |
+| 2 | Cantoni & Yuchtman | 2014 | Medieval Universities & Commerce | Institutions · legal · technology |
+| 3 | Voigtländer & Voth | 2013 | Three Horsemen of Riches | War · plague · urbanisation |
+| 4 | Pierson | 2000 | Increasing Returns & Path Dependence | Path-dependence theory |
+| 5 | Stasavage | 2016 | Representation and Consent | Democracy · institutions · war |
+| 6 | North & Weingast | 1989 | Constitutions and Commitment | Institutions · property rights |
+| 7 | Nunn | 2008 | Africa's Slave Trades | Colonialism · persistence · Africa |
+| 8 | Acemoglu & Robinson | 2000 | Why Extend the Franchise? | Democracy · inequality |
+| 9 | Landes | 2006 | Why Europe? Why Not China? | Culture · divergence |
+| 10 | Acemoglu, Hassan & Robinson | 2011 | Holocaust Legacy in Russia | Persistence · social structure |
+| — | Saxenian | 1994 | Regional Advantage | Path dependence · networks |
+| — | Schumpeter | 1943 | Capitalism, Socialism, Democracy | Creative destruction |
+| — | Arthur | 1989 | Competing Technologies & Lock-In | Increasing returns |
+| — | Katz & Shapiro | 1985 | Network Externalities | Network effects |
+| — | Dittmar | 2011 | Impact of the Printing Press | Technology · cities |
+| — | Cantoni | 2012 | Protestantism in 16th-C Germany | Religion · diffusion |
+| — | Moorsel et al. | 2012 | Incumbent Heterogeneity | Innovation |
+| — | Dell | 2010 | Peru's Mining Mita | Persistence · colonial extraction |
+| — | Yu | 2014 | Evolutionary Economics (comment) | Theory |

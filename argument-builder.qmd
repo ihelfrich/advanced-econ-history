@@ -1,0 +1,156 @@
+---
+title: "Argument Builder"
+subtitle: "A six-step method for turning any prompt into a structured 1,000-word essay"
+---
+
+::: {.callout-warning}
+## Your words, not the site's
+This page gives you a *method* and pointers to *material*. It never gives you essay prose. KCL's minimal-AI-use policy means the sentences in your essay must be written by you. Verbatim quotes from readings are fine, with page numbers.
+:::
+
+---
+
+## Why a method?
+
+You can't predict the exact essay or exam prompt. But the prompts in this module are not random — they are variations on a small number of recurring debates. A method lets you walk into *any* prompt and know what to do. The six steps below take you from a cold prompt to a structured argument in about twenty minutes of planning.
+
+---
+
+## Step 1 — Decode the prompt {#step-1}
+
+::: {.step-box}
+### [1]{.step-num} What is it really asking?
+
+Before writing anything, answer three questions on paper:
+
+**(a) What is the underlying causal claim?**
+Strip the prompt to its core. "Colonialism explains African poverty" → the claim is *historical event X causes present outcome Y*. "Only chance explains divergence" → the claim is *outcomes are random, not structural*.
+
+**(b) What dichotomy is the prompt smuggling in?**
+Most prompts present a false either/or. "Chance *or* structure." "War *or* trade." "Geography *or* institutions." The single most powerful move in this module is to **refuse the dichotomy** and show the two sides interact. Spot the dichotomy now so you can dismantle it later.
+
+**(c) What is the unit and the timescale?**
+Is the prompt about *countries* or *regions* or *firms*? Over *centuries* or *decades*? This matters: deterministic institutional stories (Acemoglu-Robinson) work best at the country/century scale; contingency and path-dependence stories (Pierson, Saxenian) work best at the region/decade scale. Pick evidence that matches the scale the prompt sets.
+:::
+
+---
+
+## Step 2 — Match it to a prompt family {#step-2}
+
+::: {.step-box}
+### [2]{.step-num} Which known debate is this?
+
+Go to **[Prompt Families](prompt-families.qmd)**. Almost every prompt in this module is a version of one of ten recurring types — luck vs. structure, colonialism and extraction, war vs. trade, geography vs. institutions, culture as explanation, did-X-cause-growth, contingency and critical junctures, reversal of fortune, does-history-matter, and institutions and growth.
+
+Each family page gives you: the trap to avoid, the key analytical move, the go-to mechanisms, the go-to papers, and the strongest counter-argument. Identifying the family means you are no longer starting from scratch — you are running a known play.
+
+If a prompt seems to sit between two families, that is useful: it usually means the best essay draws on both.
+:::
+
+---
+
+## Step 3 — Choose your position and your reframe {#step-3}
+
+::: {.step-box}
+### [3]{.step-num} Take a side — but reframe first
+
+The prompt says **"evaluate"**. That means you must reach a clear verdict: agree, disagree, or (most often) agree-with-qualification. A descriptive essay that just lists what authors said will not pass 60.
+
+But before you pick a side, **reframe the question** so you are answering on better ground. The standard reframe in this module:
+
+> The prompt offers chance *or* structure. The honest answer is that **path dependence is the framework in which chance and structure combine** — small contingent events get amplified by self-reinforcing mechanisms into large, durable outcomes. Chance is necessary but not sufficient.
+
+Your thesis sentence should state both the reframe and your verdict. Example shape: *"The claim is half right: [X] mattered, but only because [mechanism] amplified it; without that mechanism the same [X] elsewhere produced nothing."*
+:::
+
+---
+
+## Step 4 — Pick two or three mechanisms {#step-4}
+
+::: {.step-box}
+### [4]{.step-num} Name the engine, don't just gesture at it
+
+Weak essays say "history matters" or "path dependence explains it." Strong essays name the **specific mechanism** doing the work. Open the **[Evidence Bank](evidence-bank.qmd)**, filter by `type: Mechanism`, and pick the two or three that fit your prompt:
+
+- **Increasing returns** (Arthur, Pierson) — adoption breeds adoption; reversal gets costlier
+- **Network externalities** (Katz-Shapiro) — value rises with the number of users; markets tip
+- **Credible commitment** (North-Weingast, A&R franchise) — institutions that bind the ruler unlock investment
+- **Elite capture / extractive equilibria** (Acemoglu-Robinson) — those with power use it to keep it
+- **Cultural transmission** (Nunn, Voigtländer-Voth) — beliefs and distrust inherited across generations
+- **Institutional complementarity** (Pierson, Saxenian) — institutions reinforce each other; changing one destabilises the set
+- **Critical junctures** (Pierson, Stasavage) — brief windows where contingent events set a long trajectory
+
+Naming the mechanism is what separates a 2:1 from a first. Be specific.
+:::
+
+---
+
+## Step 5 — Pick your evidence cases {#step-5}
+
+::: {.step-box}
+### [5]{.step-num} Two cases, developed — not ten, listed
+
+At 1,000 words you do not have room to cite the whole syllabus. Pick **one or two empirical cases** and develop them properly: what is the claim, what is the evidence, how was causality established, what does it show.
+
+In the **[Evidence Bank](evidence-bank.qmd)**, filter by `type: Evidence` plus the theme of your prompt. Strong cases are ones where the author used a real identification strategy — a natural experiment, an instrument, a discontinuity — because you can then say *why* the evidence is credible, not just *what* it found.
+
+A within-country case (Saxenian, Dell) and a cross-country case (Nunn, A&R) together are powerful: the first shows the mechanism cleanly with fundamentals held constant, the second shows it operates at the scale the prompt asks about.
+:::
+
+---
+
+## Step 6 — Pick your counter-argument and rebut it {#step-6}
+
+::: {.step-box}
+### [6]{.step-num} Anticipate the challenge
+
+The marking criteria explicitly reward essays that "anticipate potential counter-arguments and show why these do not undermine your proposed study." Find your counter in the **[Evidence Bank](evidence-bank.qmd)** (`type: Counter-argument`) — for example:
+
+- **Selection** — were the places that "selected into" the bad outcome already worse to begin with? (the standard objection to Nunn)
+- **Liebowitz-Margolis** — is the lock-in real, or would markets arbitrage it away?
+- **Reversal of fortune** — formerly rich places are now poor, which strains pure-geography stories
+- **Scale mismatch** — a mechanism shown for regions may not transfer to countries
+
+Then rebut it: concede what is fair, and show why your argument survives. A paragraph that handles the strongest objection honestly is worth more than another paragraph of supporting evidence.
+:::
+
+---
+
+## The 1,000-word skeleton
+
+Once you have the six pieces, the structure writes itself:
+
+| Section | Words | Contains |
+|---------|-------|----------|
+| **Introduction** | ~120 | The reframe (Step 3) + your explicit thesis/verdict |
+| **Framework** | ~150 | Your two or three mechanisms (Step 4), defined precisely |
+| **Main case** | ~300 | Your strongest evidence case (Step 5), developed in full |
+| **Second case / scale** | ~200 | A contrasting case that confirms the mechanism at a different scale |
+| **Counter-argument** | ~150 | The objection (Step 6) + your rebuttal |
+| **Conclusion** | ~80 | Restate the verdict; name what evidence would change your mind |
+
+Footnotes count toward the 1,000 words. References do not. Each graph or table counts as 50 words.
+
+---
+
+## Worked example — a prompt you have *not* seen
+
+To show the method on something other than the two known prompts, take a fresh one:
+
+> **"Geography, not institutions, is the fundamental cause of why some nations are rich and others poor." Evaluate.**
+
+**Step 1 — Decode.** The causal claim: physical geography (climate, disease, soil, coastline) determines income. The smuggled dichotomy: geography *versus* institutions, as if only one can be "fundamental". Unit: countries; timescale: centuries. So country/century-scale evidence is what we need.
+
+**Step 2 — Family.** This is the *Geography vs. institutions* family (see [Prompt Families](prompt-families.qmd)). The known play: concede geography's *proximate* role, then argue institutions are the *deeper* cause, with the reversal-of-fortune evidence as the hinge.
+
+**Step 3 — Position & reframe.** Reframe: the question is not which factor acts alone, but whether geography works *directly* or *through* the institutions it helped shape. Verdict: the claim is wrong as stated — geography matters largely because it influenced which institutions formed.
+
+**Step 4 — Mechanisms.** Elite capture / extractive equilibria (A&R): colonisers built extractive institutions where the disease environment discouraged settlement. Credible commitment (North-Weingast): inclusive institutions unlock investment. Critical junctures: colonisation was the window where geography fed into institutional choice.
+
+**Step 5 — Evidence.** Main case: A&R-style reversal of fortune — places that were *rich* in 1500 (Mughal India, Aztec Mexico) are *poor* now, the opposite of what a stable-geography story predicts. Second case: Dell's mita — within one country, holding geography almost constant across a boundary, the *institution* of forced labour still depresses income today.
+
+**Step 6 — Counter.** The counter: malaria and tropical agriculture have direct productivity effects (the Sachs position). Rebuttal: concede the direct channel exists, but note it cannot explain the *reversal* — geography did not flip, so a purely geographic story cannot explain why the global income ranking inverted.
+
+**Skeleton.** Intro states the reframe and verdict; framework defines extractive vs. inclusive institutions and credible commitment; main section runs reversal of fortune; second section runs the mita as a within-country test; counter-argument handles Sachs; conclusion gives the verdict and says the decisive evidence would be a setting where geography varies but institutions are held fixed.
+
+That is a complete, first-class-shaped plan for a prompt that appears nowhere else on this site. The method is the point.

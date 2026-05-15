@@ -1,0 +1,248 @@
+---
+title: "Additional & Supplementary Readings"
+description: "Arthur, Katz-Shapiro, Dittmar, Cantoni, Saxenian, Schumpeter, Dell, and more"
+---
+
+::: {.callout-tip}
+Use **Ctrl+F / Cmd+F** to search this page, or use the site-wide search bar at the top.
+:::
+
+---
+
+## Essential additions for the essay
+
+These readings are in the **"Additional Readings for the Essay"** folder. They are not core weekly readings but are strongly recommended for the "chance" and path-dependence prompts.
+
+---
+
+### Arthur (1989) — The foundational model of lock-in
+
+::: {.paper-card}
+<span class="tag tag-path">Path dependence — theory</span>
+<span class="tag tag-net">Increasing returns</span>
+<span class="tag tag-path">Lock-in</span>
+
+::: {.paper-abstract}
+**The paper that established increasing-returns lock-in as a serious economic concept.** Arthur models markets in which two competing technologies vie for adoption. Under increasing returns (the more a technology is adopted, the better it gets), small early events — chance adoptions — can determine which technology "corners the market" permanently, even if the winning technology is inferior.
+
+**Key properties identified:**
+
+- **Non-predictability:** Ex-ante knowledge of technology quality and adopter preferences cannot predict the outcome.
+- **Inflexibility:** Once a technology gains a lead, the process becomes "locked in" — it becomes progressively harder to switch.
+- **Non-ergodicity:** Historical events (early adopter choices) are not averaged away; they permanently influence the outcome.
+- **Potential inefficiency:** The locked-in technology may be inferior to the road not taken.
+
+**The VHS-Betamax example** is the canonical illustration: VHS gained an early lead, network effects compounded it, and Betamax (arguably the superior format) lost permanently.
+
+**Why it matters for your essay:** Arthur provides the *formal model* behind Pierson's (Week 4) theoretical account and Saxenian's (Supplementary) empirical one. If you cite Arthur, you're grounding your argument in the precise economics, not just the intuition.
+:::
+
+::: {.keyquote}
+"A technology that by chance gains an early lead in adoption may eventually 'corner the market' of potential adopters, with the other technologies becoming locked out."
+<cite>Economic Journal 1989, p. 116</cite>
+:::
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/11d5DrFk8Nyzbidi-iiYmfuMzwqJozlJe/view)
+:::
+:::
+
+---
+
+### Katz & Shapiro (1985) — Network externalities
+
+::: {.paper-card}
+<span class="tag tag-net">Network effects</span>
+<span class="tag tag-path">Lock-in</span>
+<span class="tag tag-inst">Compatibility</span>
+
+::: {.paper-abstract}
+**The foundational economics paper on network externalities** — the phenomenon in which a product's value to a user increases with the number of other users consuming it.
+
+**Three sources of network externalities:**
+
+1. *Direct* network effects: telephones, fax machines, data networks — more users = more possible connections.
+2. *Indirect* hardware-software effects: more hardware users → more software produced → each hardware user benefits from richer software.
+3. *Postpurchase service* effects: larger installed base → denser service network → each owner benefits.
+
+**Main results:**
+
+- Firms strategically try to influence expectations about network size (via penetration pricing, announcements, etc.).
+- Compatibility decisions are strategic: incompatibility can be rational for a dominant firm.
+- Markets may "tip" to a single standard — the one that coordinates expectations first.
+- The selected standard may not be the socially optimal one.
+
+**Why it matters for your essay:** Katz-Shapiro is Pierson's "network externality" mechanism given economic precision. It explains why Silicon Valley's labour market, supplier ecosystem, and VC network all became self-reinforcing: each firm that joined increased the value of the network for all others.
+:::
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1kRWotqJZz4oQzbub3jwen92UM6v0VJku/view)
+:::
+:::
+
+---
+
+### Dittmar (2011) — The Printing Press and City Growth
+
+::: {.paper-card}
+<span class="tag tag-path">Technology diffusion</span>
+<span class="tag tag-inst">Information</span>
+<span class="tag tag-demo">Cities</span>
+
+::: {.paper-abstract}
+**Did the printing press cause economic growth?** Dittmar uses new city-level data to test whether cities that adopted the movable type printing press in the 1400s grew faster than comparable cities that did not.
+
+**Finding:** Between 1500 and 1600, cities that had printing presses in the 1400s grew 60% faster than otherwise similar cities. Cities that adopted early had no prior growth advantage, ruling out the most obvious selection story.
+
+**Instrumental variable:** Distance from Mainz (where Gutenberg established the first press, ~1450) strongly predicts early adoption — printers trained in Mainz set out in "concentric circles". Distance from Mainz is unrelated to prior city growth.
+
+**Mechanism:** Print media lowered the cost of transmitting information, promoted human capital accumulation, and transformed business practices. The economic effects worked through these externalities rather than through direct productivity gains in the printing sector.
+
+**Path dependence angle:** Cities that happened to be near Mainz — a geographic accident — got presses first, grew faster, attracted more educated workers and merchants, and locked in an advantage. Small initial difference → durable divergence.
+:::
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/17XcFYDELfcfugL-5qcz9YNPBy-p6IRFT/view)
+:::
+:::
+
+---
+
+### Cantoni (2012) — Protestantism in 16th-Century Germany
+
+::: {.paper-card}
+<span class="tag tag-path">Religion & diffusion</span>
+<span class="tag tag-inst">Germany, Reformation</span>
+
+::: {.paper-abstract}
+**What explains the spread of Protestantism across Holy Roman Empire territories?** Cantoni finds that a territory's distance to Wittenberg (where Luther taught) is the strongest predictor of Protestant adoption — consistent with a theory of strategic neighbourhood interaction, where lords chose the Reformation partly because powerful neighbours were doing so (reducing the political risk).
+
+**Setting:** The Holy Roman Empire in the 16th century — hundreds of small territories made a binary choice (Protestant or Catholic) in a short time window (1517–1624).
+
+**Findings:** Distance to Wittenberg matters enormously. Spatial patterns show wave-like diffusion consistent with the neighbourhood-interaction model.
+
+**Economic history relevance:** The paper is about institutional diffusion — how a new "technology" (religious organisation) spreads across a political landscape. The mechanisms (strategic interaction, geographic diffusion) generalise to any institutional adoption question.
+
+**Connection to Dittmar (2011):** Both use distance-from-origin instruments for early adoption of a major innovation (printing press, Protestant Reformation). Both find persistent effects of early adoption. Together they make a powerful argument that small geographic accidents can determine which places adopt transformative institutions first.
+:::
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1op9MPTEFzf9ZtYH0wt3B1u2gs4cJ7S3t/view)
+:::
+:::
+
+---
+
+## Supplementary texts (root of Drive folder)
+
+These files are uploaded to the top level of the course Drive folder.
+
+---
+
+### Saxenian (1994) — Regional Advantage *(primary text)*
+
+::: {.paper-card}
+<span class="tag tag-path">Path dependence</span>
+<span class="tag tag-net">Network effects</span>
+<span class="tag tag-inst">Regional systems</span>
+
+::: {.paper-abstract}
+**The central empirical case study for path dependence in this course.** AnnaLee Saxenian compares two US high-tech regions — Silicon Valley and Route 128 (Boston) — that had nearly identical starting points in the 1950s but diverged dramatically in the 1980s, when Silicon Valley adapted to the minicomputer crisis and Route 128 collapsed.
+
+**Saxenian's argument:** The difference was not initial endowments or chance alone. It was the *industrial system* that organised production. Silicon Valley had a network-based system (open labour markets, cross-firm information sharing, flexible collaboration); Route 128 had an independent firm-based system (secrecy, self-sufficiency, vertical integration, hierarchical management).
+
+**Why this matters for path dependence:** The differences in industrial organisation were themselves path-dependent — they arose from historical choices about firm structure and labour practices in the 1950s–1960s, compounded by mutual reinforcement among institutions (culture + labour markets + VCs + universities), and became *more* entrenched as time passed. Rapid technological change in the 1980s didn't break the path — it *revealed* the lock-in.
+
+See the [Full Corpus](../corpus.qmd) for verbatim quotes and structured argument summaries.
+:::
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1gpNVuTV79nTrqoFkibTZarO4aiT2cs-C/view) · [Ian's Reading Companion (Google Doc)](https://docs.google.com/document/d/1gwBv_2BMxXDn8ZjUcxGWFGQQbi3KHNqH4rud87T9Ch0/edit)
+:::
+:::
+
+---
+
+### Schumpeter (1943) — Capitalism, Socialism and Democracy
+
+::: {.paper-card}
+<span class="tag tag-path">Creative destruction</span>
+<span class="tag tag-inst">Innovation</span>
+
+::: {.paper-abstract}
+**"Creative destruction"** — Schumpeter's famous concept — holds that capitalism's essential feature is the ceaseless replacement of incumbents by innovators. The Industrial Revolution was not a smooth accumulation of capital; it was a series of destructions of existing firms, industries, and production methods by new entrants with superior technologies.
+
+**Relevant chapters:** Part II, especially Chapter VII ("The Process of Creative Destruction") and Chapter VIII ("Monopolistic Practices").
+
+**Tension with path dependence (Seam A3):** If Schumpeter is right at the regional level, rapid technological change should *destroy* path-dependent advantages — the Fairchilds and DECs of the world should be replaced by firms from *different* geographies. Yet Saxenian finds the opposite: rapid change in the 1980s *strengthened* Silicon Valley's advantage. The resolution: creative destruction operates at the *firm* level (Fairchild → Intel → Nvidia), while path dependence operates at the *regional* level. Silicon Valley is the stable container for a revolving cast of firms. See [Seam A3](../essay/seams.qmd#seam-a3).
+:::
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1R3fs8vOrZJZ2g1u0aA5MR-mSxvT0iei2/view)
+:::
+:::
+
+---
+
+### Moorsel, He, Oltmans & Huibers (2012) — Incumbent Heterogeneity in Creative Destruction
+
+::: {.paper-card}
+<span class="tag tag-path">Path dependence</span>
+<span class="tag tag-inst">Incumbent response</span>
+
+::: {.paper-abstract}
+**How do incumbent organisations respond to disruptive change?** Using three Dutch newspaper organisations as cases, Moorsel et al. identify four dimensions of incumbent response to discontinuous change: *response timing* (early or late), *commitment size* (big or small), *commitment progression* (continuous or intermittent), and *capability-gap bridging approach* (internal development, alliance, or acquisition).
+
+**Key finding:** Incumbent responses are neither mutually exclusive nor static — they vary over time and across firms depending on incumbent-specific characteristics and interrelated contingencies.
+
+**Connection to Saxenian:** Route 128 firms showed the worst configuration: *late* response, *small* commitment, *intermittent* progression, *internal development* only. Silicon Valley network firms showed the best: early response, flexible commitment, continuous adjustment, alliances. Moorsel et al. provide a fine-grained taxonomy of *why* the Route 128 incumbents failed to adapt.
+:::
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1j8ZZow2eJwNgyiOS9pZYKcQsxoVg6vWO/view)
+:::
+:::
+
+---
+
+### Dell (2010) — Persistent Effects of Peru's Mining Mita
+
+::: {.paper-card}
+<span class="tag tag-colon">Colonial extraction</span>
+<span class="tag tag-path">Persistence</span>
+<span class="tag tag-inst">Peru, forced labour</span>
+
+::: {.paper-abstract}
+**Do colonial forced-labour institutions have century-long effects?** Dell uses regression discontinuity at the sharp geographic boundary of Spain's *mita* — a forced mining labour system in Peru and Bolivia (1573–1812) — to identify causal long-run effects.
+
+**Boundary design:** The mita required over 200 communities to send one-seventh of adult males to Potosí/Huancavelica mines. The assignment was binary at the boundary: inside = mita; outside = exempt. Dell compares households on either side of the boundary today.
+
+**Findings:** Inside the mita boundary, households have 25% lower consumption and 6 percentage points higher stunted child growth *today*. Inside districts historically had fewer large landowners and lower educational attainment; today they are less connected to road networks and more likely to be subsistence farmers.
+
+**Channels of persistence:** Land tenure (mita districts had weaker property rights → no large landowners → no investment in public goods) and public goods provision (no landowners = no political voice = worse roads). These channels compounded over centuries.
+
+**Note on file name:** The file is labelled "Not a core reading" — it's supplementary context for the Dell/mita methodology, which is relevant to Ian's Mining Externality Atlas project.
+:::
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1vtVlrJzX6Ciaz5L0hXHzfqEME8gdD6Y9/view)
+:::
+:::
+
+---
+
+### Yu (2014) — Evolutionary Economics and Creative Destruction (Comment)
+
+::: {.paper-card}
+<span class="tag tag-path">Evolutionary economics</span>
+
+::: {.paper-abstract}
+A critical comment on Metcalfe's *Evolutionary Economics and Creative Destruction*, arguing that evolutionary economics has not fully escaped the equilibrium framework of mainstream economics. Published in *World Review of Political Economy*, 2010 (filed as Yu 2014 in the course folder).
+
+Minor supplementary reading; relevant if you want to push back on Schumpeterian creative destruction arguments from a heterodox angle.
+:::
+
+::: {.paper-links}
+[📄 Open PDF in Drive](https://drive.google.com/file/d/1YhbAi_hT2SLIhqBPHEcbevCSw55oa2rT/view)
+:::
+:::
