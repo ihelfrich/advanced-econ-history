@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Evidence Bank – Advanced Topics in Economic History</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-acf12a64177840b8d86f2d4f01b2e9fb.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a83b9cbc7d5b937c0f740144d57f00a1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": true,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Advanced Topics in Economic History</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./argument-builder.html"> 
+<span class="menu-text">Argument Builder</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./evidence-bank.html" aria-current="page"> 
+<span class="menu-text">Evidence Bank</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./prompt-families.html"> 
+<span class="menu-text">Prompt Families</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-readings" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Readings</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-readings">    
+        <li>
+    <a class="dropdown-item" href="./readings/core.html">
+ <span class="dropdown-text">Core Readings (Weeks 1–10)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./readings/additional.html">
+ <span class="dropdown-text">Additional Readings</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./corpus.html">
+ <span class="dropdown-text">Full Knowledge Corpus</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-reference" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Reference</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-reference">    
+        <li>
+    <a class="dropdown-item" href="./concepts.html">
+ <span class="dropdown-text">Concepts &amp; Mechanisms</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./essay/seams.html">
+ <span class="dropdown-text">Worked Examples</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./essay/marking.html">
+ <span class="dropdown-text">Marking Criteria</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Evidence Bank</h1>
+<p class="subtitle lead">Filter claims, mechanisms, evidence and counter-arguments — combine facets to build an argument</p>
+</div>
+
+
+
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>How to use this
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Type in the search box <strong>and</strong> click facet chips to narrow down. Combine a <strong>theme</strong> with a <strong>mechanism</strong> with a <strong>prompt family</strong> to surface exactly the components your argument needs — for example <code>War</code> + <code>Critical juncture</code> finds the building blocks for a war-and-development essay. Within a row, chips are <em>or</em>; across rows they are <em>and</em>. Each card tells you what it is (claim, mechanism, evidence, counter, reframe, method), where it comes from, and when to reach for it.</p>
+</div>
+</div>
+<div id="eb-app">
+  <div class="eb-searchbar">
+    <input id="eb-search" type="text" placeholder="Search the evidence bank — author, concept, phrase (e.g. 'commitment', 'slave trade', 'reversal')" autocomplete="off">
+    <div class="eb-facets" id="eb-facets"></div>
+  </div>
+  <div class="eb-controls">
+    <span id="eb-count"></span>
+    <button id="eb-clear">Clear all filters</button>
+  </div>
+  <div id="eb-results"></div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  // ── Facet label maps ──
+  const TYPE = {
+    reframe:"Reframe", mechanism:"Mechanism", evidence:"Evidence",
+    claim:"Claim", counter:"Counter-argument", method:"Method"
+  };
+  const THEME = {
+    colonialism:"Colonialism", institutions:"Institutions", war:"War", trade:"Trade",
+    geography:"Geography", culture:"Culture", technology:"Technology", democracy:"Democracy",
+    persistence:"Persistence", networks:"Networks", religion:"Religion", finance:"Finance"
+  };
+  const MECH = {
+    "increasing-returns":"Increasing returns", "network-externalities":"Network externalities",
+    "cultural-transmission":"Cultural transmission", "elite-capture":"Elite capture",
+    "credible-commitment":"Credible commitment", "critical-juncture":"Critical juncture",
+    "malthusian":"Malthusian dynamics", "institutional-complementarity":"Institutional complementarity",
+    "switching-costs":"Switching costs / lock-in", "spinoff-genealogy":"Spinoff genealogy",
+    "creative-destruction":"Creative destruction"
+  };
+  const FAMILY = {
+    luck:"Luck vs. structure", colonialism:"Colonialism & extraction", "war-trade":"War vs. trade",
+    "geog-inst":"Geography vs. institutions", culture:"Culture as explanation",
+    "did-x":"Did X cause growth?", contingency:"Contingency & junctures",
+    reversal:"Reversal of fortune", history:"Does history matter?",
+    "institutions-growth":"Institutions & growth"
+  };
+
+  // ── The evidence ──
+  const DATA = [
+    {t:"reframe", ti:"The chance-vs-structure dichotomy is false", s:"Core analytical move",
+     b:`Prompts that pit "chance" against "structure" present a false either/or. Path dependence is the framework in which the two combine: small contingent events get amplified by self-reinforcing mechanisms into large, durable inequalities. Chance is necessary but not sufficient.`,
+     th:["persistence"], m:["increasing-returns","critical-juncture"], f:["luck","contingency"],
+     u:"Any prompt that says 'only chance', 'luck', or pits randomness against determinism."},
+
+    {t:"reframe", ti:"Path dependence vs. persistence — two species of 'history matters'", s:"Pierson (2000); Nunn (2008)",
+     b:`Path dependence (Pierson, Arthur, Saxenian) works through increasing-returns feedback: each step raises the cost of reversal, so the system compounds. Persistence via transmission (Nunn, Voigtländer-Voth, A-H-R) works through inheritance without compounding. Both refute "history is irrelevant" but have different policy implications. Conflating them is a 2:1; separating them is a first.`,
+     th:["persistence","institutions"], m:["increasing-returns","cultural-transmission"], f:["history","luck"],
+     u:"Any 'does history matter' prompt, or whenever you cite Nunn or V-V next to Pierson."},
+
+    {t:"reframe", ti:"Scale determines which theory applies", s:"Acemoglu-Robinson vs. Pierson-Saxenian",
+     b:`Deterministic institutional stories (A&R) work best at the country scale and century timeframes, where fundamentals swamp contingency. Contingency and path-dependence stories (Pierson, Saxenian) work best at the region scale and decade timeframes, where fundamentals are equalised and small events have room to matter. Match your evidence to the scale the prompt sets.`,
+     th:["institutions","geography"], m:["critical-juncture","elite-capture"], f:["geog-inst","contingency","luck"],
+     u:"When a prompt's unit (country vs. region) or timescale lets you choose between deterministic and contingent framings."},
+
+    {t:"reframe", ti:"Reversal of fortune is the fingerprint of institutions", s:"Acemoglu-Robinson logic",
+     b:`Places that were relatively rich in 1500 (Mughal India, Aztec Mexico) are relatively poor today. Geography and culture are roughly stable, so they cannot explain a reversal. Only a cause that itself changed — the institutions colonisers imposed — can. A reversal is therefore strong evidence for an institutional cause and against stable-factor stories.`,
+     th:["institutions","geography","colonialism"], m:["elite-capture","critical-juncture"], f:["reversal","geog-inst","colonialism"],
+     u:"Geography-vs-institutions prompts, reversal-of-fortune prompts, or to rebut a pure-geography claim."},
+
+    {t:"reframe", ti:"Rapid technological change exposes lock-in, it does not break it", s:"Saxenian (1994)",
+     b:`A naive view says rapid technological change should clear incumbents and dissolve path-dependent advantages. Saxenian finds the opposite: in stable times Route 128's vertical integration was an advantage; in volatile times it became a liability. The lock-in was always there — volatility merely revealed it.`,
+     th:["technology","networks","persistence"], m:["institutional-complementarity","switching-costs"], f:["luck","contingency","history"],
+     u:"When a prompt suggests technological change makes history irrelevant."},
+
+    {t:"reframe", ti:"Firm-level creative destruction can reinforce regional path dependence", s:"Schumpeter (1943); Saxenian (1994)",
+     b:`Schumpeter's creative destruction operates at the firm level — Fairchild was destroyed and replaced by Intel and others. But the region persisted: each generation of spinoffs deepened the network. The two theories address different objects, so creative destruction at the firm level can strengthen path dependence at the regional level.`,
+     th:["technology","networks"], m:["creative-destruction","spinoff-genealogy","increasing-returns"], f:["contingency","history"],
+     u:"When a prompt uses Schumpeter to argue against persistence or lock-in."},
+
+    {t:"mechanism", ti:"Increasing returns", s:"Arthur (1989); Pierson (2000)",
+     b:`Adoption breeds adoption: the more a technology, institution or practice is used, the greater the return to using it, so reversal becomes progressively costlier. This is the engine of path dependence in Pierson's strict sense — it produces unpredictability, inflexibility, non-ergodicity and potential inefficiency.`,
+     th:["technology","institutions","persistence"], m:["increasing-returns"], f:["luck","contingency","history","did-x"],
+     u:"Whenever you need to name the engine behind a 'small events, large consequences' claim."},
+
+    {t:"mechanism", ti:"Network externalities", s:"Katz & Shapiro (1985)",
+     b:`A product or standard becomes more valuable as more people use it. Expectations about which option will win become self-fulfilling, and markets "tip" to a single standard — not necessarily the best one. Direct, hardware-software and service-network channels all generate this effect.`,
+     th:["technology","networks"], m:["network-externalities"], f:["luck","did-x","contingency"],
+     u:"Technology-adoption and clustering arguments; explaining why a standard or hub becomes dominant."},
+
+    {t:"mechanism", ti:"Credible commitment", s:"North & Weingast (1989); A&R (2000)",
+     b:`A ruler who merely promises to respect property rights or to redistribute is not credible — fiscal pressure will lead them to renege. A credible commitment requires an institution the ruler cannot override (Parliament after 1688; an extended franchise). Credible commitment is what unlocks investment and growth.`,
+     th:["institutions","democracy","finance"], m:["credible-commitment"], f:["institutions-growth","did-x","war-trade"],
+     u:"Institutions-and-growth prompts; explaining why constraints on power have economic value."},
+
+    {t:"mechanism", ti:"Elite capture / extractive equilibria", s:"Acemoglu & Robinson",
+     b:`Once a group holds political power it has incentives to build institutions that entrench its advantage — extracting an existing surplus rather than enabling broad-based investment. Extractive equilibria are self-reinforcing because the powerful use power to keep it.`,
+     th:["institutions","colonialism"], m:["elite-capture"], f:["colonialism","geog-inst","reversal","institutions-growth"],
+     u:"Colonialism prompts, reversal-of-fortune prompts, any 'why do bad institutions persist' question."},
+
+    {t:"mechanism", ti:"Cultural transmission", s:"Nunn (2008); Voigtländer & Voth (2013)",
+     b:`Beliefs, norms and distrust are taught by one generation to the next. The transmitted trait persists long after the original cause is gone — but there is no compounding feedback, so this is persistence, not path dependence in Pierson's strict sense. Reversal requires generational change rather than breaking a feedback loop.`,
+     th:["culture","persistence"], m:["cultural-transmission"], f:["culture","history","colonialism"],
+     u:"Culture-as-explanation prompts; whenever you cite Nunn's transmitted distrust or V-V's antisemitism."},
+
+    {t:"mechanism", ti:"Institutional complementarity", s:"Pierson (2000); Saxenian (1994)",
+     b:`Institutions reinforce one another: culture, labour markets, finance and universities form a mutually supporting set. Changing one in isolation destabilises the whole, which is why coherent regional systems are hard to copy and slow to change. Saxenian's "mutually reinforcing components" (p. 8) is the explicit statement.`,
+     th:["institutions","networks"], m:["institutional-complementarity"], f:["luck","history","did-x"],
+     u:"Explaining why institutional bundles persist and why piecemeal reform or imitation fails."},
+
+    {t:"mechanism", ti:"Critical junctures", s:"Pierson (2000); Stasavage (2016)",
+     b:`A critical juncture is a brief window when a system sits at a branching point. A contingent event then has outsized, lasting effects because increasing-returns feedback locks the chosen branch in afterwards. Contingency without the subsequent lock-in is just noise.`,
+     th:["institutions","persistence"], m:["critical-juncture","increasing-returns"], f:["contingency","luck","war-trade"],
+     u:"Contingency prompts; framing a historical event as the trigger of a long trajectory."},
+
+    {t:"mechanism", ti:"Malthusian multiple steady states", s:"Voigtländer & Voth (2013)",
+     b:`In a Malthusian economy wages and population co-determine each other, but with two sectors and urban mortality the system has multiple steady states. A large enough population shock can move the economy permanently to a higher-wage equilibrium — escaping the "Iron Law of Wages" without any productivity growth.`,
+     th:["war","persistence"], m:["malthusian","critical-juncture"], f:["war-trade","contingency","did-x"],
+     u:"War-vs-trade prompts and any question about pre-industrial European income growth."},
+
+    {t:"mechanism", ti:"Spinoff genealogy", s:"Klepper; Saxenian (1994)",
+     b:`Regional persistence can be explained mechanically: employees of incumbent firms leave to found spinoffs nearby, so successful regions reproduce themselves through firm lineage. Saxenian's Fairchild "family tree" (p. 31) is this mechanism — but it only operates where the local culture permits high labour mobility.`,
+     th:["networks","technology"], m:["spinoff-genealogy"], f:["contingency","history"],
+     u:"Explaining regional persistence; pairing a mechanical channel with Saxenian's cultural one."},
+
+    {t:"mechanism", ti:"Creative destruction", s:"Schumpeter (1943)",
+     b:`Capitalism's distinctive feature is the ceaseless replacement of incumbents by innovators. Growth is not smooth accumulation but a sequence of destructions of existing firms, methods and industries by superior new entrants.`,
+     th:["technology"], m:["creative-destruction"], f:["did-x","history"],
+     u:"Technology and innovation prompts; setting up the Schumpeter-Saxenian tension."},
+
+    {t:"claim", ti:"Atlantic trade drove the rise of Europe through institutional change", s:"Acemoglu, Johnson & Robinson (2005) — Week 1",
+     b:`The post-1500 rise of Western Europe is concentrated in Atlantic-trading nations. Trade mattered not only directly but by inducing institutional change: where initial institutions checked the monarchy, trade strengthened merchants who won property-rights protections; where the monarchy was strong, trade enriched the Crown and entrenched extraction.`,
+     th:["trade","institutions","colonialism"], m:["elite-capture","credible-commitment"], f:["did-x","institutions-growth","war-trade","colonialism"],
+     u:"Did-X-cause-growth, war-vs-trade, and colonialism prompts at the country scale."},
+
+    {t:"evidence", ti:"Urbanisation 1500–1850: only Atlantic traders grew", s:"Acemoglu, Johnson & Robinson (2005) — Week 1",
+     b:`Using urbanisation rates as a proxy for income per capita, virtually the entire Western European growth differential between 1500 and 1850 is accounted for by nations with Atlantic access and substantial Atlantic trade. Non-Atlantic Europe did not show the same rise.`,
+     th:["trade","institutions"], m:["elite-capture"], f:["did-x","institutions-growth"],
+     u:"As the cross-country empirical anchor for an institutions-and-trade argument."},
+
+    {t:"claim", ti:"Medieval universities causally expanded commerce via legal training", s:"Cantoni & Yuchtman (2014) — Week 2",
+     b:`German universities founded after 1386 trained students in Roman and canon law. Legally trained graduates staffed administrative roles that reduced the uncertainty of trade, raising the rate at which markets were established.`,
+     q:`Universities provided training in newly rediscovered Roman and canon law; students with legal training served in positions that reduced the uncertainty of trade in the Middle Ages.`,
+     c:`Cantoni & Yuchtman (2014, p. 823)`,
+     th:["institutions","technology","trade"], m:["institutional-complementarity","credible-commitment"], f:["did-x","institutions-growth"],
+     u:"Did-X-cause-growth prompts; institutions as the channel for an innovation's economic effect."},
+
+    {t:"method", ti:"Papal schism as an exogenous shock to university supply", s:"Cantoni & Yuchtman (2014) — Week 2",
+     b:`The 1378 papal schism cut German students off from French and Italian universities, triggering new German foundations after 1386. Distance to the nearest new university instruments for legal training; the trend in market establishment breaks upward in 1386, largest where distance fell most, with no differential pre-trend.`,
+     th:["institutions"], m:[], f:["did-x"],
+     u:"As a model of credible causal identification; evaluating whether a 'did X cause growth' claim is believable."},
+
+    {t:"claim", ti:"War, plague and urbanisation jointly broke the Malthusian trap", s:"Voigtländer & Voth (2013) — Week 3",
+     b:`The Black Death raised wages by cutting population; higher wages shifted demand to urban goods; cities were mortality hubs, and wars financed by richer cities spread disease further. The "Three Horsemen" formed a self-sustaining cycle that lifted European incomes permanently before any industrialisation.`,
+     th:["war","persistence","trade"], m:["malthusian","critical-juncture"], f:["war-trade","did-x","contingency"],
+     u:"War-vs-trade prompts; showing war and trade as complementary, not rival, causes."},
+
+    {t:"evidence", ti:"Calibration reproduces Europe's rise with no technological change", s:"Voigtländer & Voth (2013) — Week 3",
+     b:`A calibrated two-sector Malthusian model accounts for the sustained rise in European urbanisation and permanently higher per-capita income by 1700 without invoking productivity growth — the work is done by demographic dynamics, not technology.`,
+     th:["war","persistence"], m:["malthusian"], f:["war-trade","did-x"],
+     u:"To argue that demographic shocks, not technology, explain pre-industrial divergence."},
+
+    {t:"claim", ti:"Five properties of increasing-returns processes", s:"Pierson (2000) — Week 4",
+     b:`Pierson's canonical statement: increasing-returns processes are (1) unpredictable, (2) inflexible — hard to exit once entered, (3) non-ergodic — early small events are not averaged away, (4) potentially inefficient, and (5) marked by critical junctures. This is the theoretical backbone for any path-dependence argument.`,
+     th:["institutions","persistence"], m:["increasing-returns","critical-juncture"], f:["luck","contingency","history"],
+     u:"Cite for the precise definition of path dependence — essential in any luck-vs-structure essay."},
+
+    {t:"claim", ti:"Politics is especially prone to path dependence", s:"Pierson (2000) — Week 4",
+     b:`Political institutions are not priced in markets, so there is no arbitrage to correct inefficient paths; setup costs are large; and actors actively work to lock in arrangements that favour them. Politics therefore exhibits stronger path dependence than markets.`,
+     th:["institutions","democracy"], m:["increasing-returns","institutional-complementarity"], f:["history","institutions-growth"],
+     u:"To explain why political and institutional outcomes lock in more firmly than market outcomes."},
+
+    {t:"claim", ti:"Representative government arose from fragmentation and weak rulers", s:"Stasavage (2016) — Week 5",
+     b:`Medieval Western Europe's small, fragmented polities had low transaction costs for assembling representatives, and rulers too weak to tax without consent. This combination produced representative government — an outcome Stasavage attributes ultimately to the accident of the Western Roman Empire's collapse.`,
+     q:`In a curious way, then, we might say, "No barbarian invasions, no democracy."`,
+     c:`Stasavage (2016, p. 145)`,
+     th:["democracy","institutions","war"], m:["critical-juncture"], f:["contingency","luck","institutions-growth"],
+     u:"Contingency prompts; institutional origins as a historical accident."},
+
+    {t:"evidence", ti:"Comparative: Byzantium, the Abbasids and Song China taxed without consent", s:"Stasavage (2016) — Week 5",
+     b:`Where states were large and unified — the Byzantine Empire, the Abbasid Caliphate, Song Dynasty China — rulers were strong enough to tax without summoning assemblies, so representative institutions did not take hold. The contrast isolates fragmentation and weak rulers as the European difference.`,
+     th:["democracy","institutions"], m:["critical-juncture"], f:["contingency","geog-inst","culture"],
+     u:"A comparative case for why representative institutions are not inevitable."},
+
+    {t:"claim", ti:"The Glorious Revolution enabled credible commitment to property rights", s:"North & Weingast (1989) — Week 6",
+     b:`The constitutional settlement after 1688 gave Parliament real power to constrain the Crown. This let the government credibly commit not to confiscate wealth — a commitment no ruler can make by promise alone — which in turn unlocked investment and growth.`,
+     q:`Rules the sovereign can readily revise differ significantly in their implications for performance from exactly the same rules when not subject to revision.`,
+     c:`North & Weingast (1989, p. 803)`,
+     th:["institutions","democracy","finance"], m:["credible-commitment","critical-juncture"], f:["institutions-growth","did-x","contingency"],
+     u:"Institutions-and-growth prompts; the Glorious Revolution as a critical juncture."},
+
+    {t:"evidence", ti:"Government borrowing costs fell sharply after 1688", s:"North & Weingast (1989) — Week 6",
+     b:`Capital markets responded to the post-1688 settlement: the cost of government borrowing fell dramatically and private capital markets deepened. Interest rates are the cleanest test that investors believed the commitment to property rights was real.`,
+     th:["institutions","finance"], m:["credible-commitment"], f:["institutions-growth","did-x"],
+     u:"Quantitative evidence that institutional change had measurable economic effects."},
+
+    {t:"claim", ti:"Africa's slave trades causally lowered current incomes", s:"Nunn (2008) — Week 7",
+     b:`Countries from which more slaves were exported between 1400 and 1900 are poorer today. The proposed mechanism: slave raids generated intertribal conflict and distrust and weakened state formation, with effects transmitted across generations.`,
+     q:`The African countries that are the poorest today are the ones from which the most slaves were taken.`,
+     c:`Nunn (2008, p. 140)`,
+     th:["colonialism","persistence","culture"], m:["cultural-transmission"], f:["colonialism","history","culture"],
+     u:"Colonialism prompts focused on Africa; persistence-via-transmission examples."},
+
+    {t:"method", ti:"Slave-export estimates and a distance-to-demand instrument", s:"Nunn (2008) — Week 7",
+     b:`Nunn builds country-level slave-export estimates from shipping records and ethnic identifiers, then instruments export intensity with each country's distance from the slave-trade destination ports — variation plausibly unrelated to current income except through the slave trade.`,
+     th:["colonialism"], m:[], f:["colonialism","did-x"],
+     u:"Evaluating whether the slave-trade-causes-poverty claim is causally credible."},
+
+    {t:"counter", ti:"Selection: were the weakest states simply more vulnerable to raiding?", s:"Counter to Nunn (2008)",
+     b:`The natural objection to any persistence claim: societies that "selected into" the bad outcome may have been weaker or poorer already. Nunn's instrument is designed to address this, but the mechanism — distrust and weak state formation — remains partly inferred rather than directly measured.`,
+     th:["colonialism","persistence"], m:[], f:["colonialism","history","luck"],
+     u:"As the counter-argument paragraph in a colonialism or persistence essay."},
+
+    {t:"claim", ti:"Elites extended the franchise as a commitment device", s:"Acemoglu & Robinson (2000) — Week 8",
+     b:`Nineteenth-century elites extended voting rights to prevent revolution. A promise to redistribute under existing institutions was not credible; extending the franchise changed the political equilibrium itself, making future redistribution credible — and explains the downturn of the Kuznets curve.`,
+     th:["democracy","institutions"], m:["credible-commitment"], f:["institutions-growth","contingency"],
+     u:"Democratisation prompts; another application of the credible-commitment mechanism."},
+
+    {t:"evidence", ti:"British franchise extensions followed unrest; the Kuznets curve", s:"Acemoglu & Robinson (2000) — Week 8",
+     b:`Britain's franchise extensions of 1832, 1867 and 1884 each followed periods of significant social unrest, and inequality peaked around the point of extension before falling — matching the theory that the threat of revolution drove democratisation.`,
+     th:["democracy","institutions"], m:["credible-commitment"], f:["institutions-growth"],
+     u:"Empirical support for a strategic-elite account of democratisation."},
+
+    {t:"claim", ti:"European exceptionalism is culture and institutions, not luck", s:"Landes (2006) — Week 9",
+     b:`Landes argues Europe's rise reflects deep cultural and institutional features — a valuation of systematic inquiry, secure property rights for entrepreneurs, a competitive state system — not contingency. China had the ingredients (printing, gunpowder, ocean-going ships) but lacked the cultural and institutional setting to use them.`,
+     th:["culture","institutions","geography"], m:[], f:["culture","geog-inst","luck"],
+     u:"Culture-as-explanation prompts; the hard structuralist pole of the chance-vs-structure debate."},
+
+    {t:"counter", ti:"Landes's frontal attack on luck and contingency explanations", s:"Landes (2006) — Week 9",
+     b:`Landes openly rejects revisionist "history as accident" accounts (Pomeranz, Goody). Useful as the strongest anti-contingency voice: cite it to set up the path-dependence middle ground, which keeps contingency but explains why it had durable effects.`,
+     q:`Don't you believe it.`,
+     c:`Landes (2006, p. 4), on claims of Asian priority`,
+     th:["culture","geography"], m:[], f:["luck","culture","contingency"],
+     u:"To represent the determinist side fairly before reframing toward path dependence."},
+
+    {t:"claim", ti:"Holocaust intensity predicts long-run outcomes in Russia", s:"Acemoglu, Hassan & Robinson (2011) — Week 10",
+     b:`Russian cities and oblasts where the Holocaust was more intense have lower population, income and wages today and higher communist vote shares. The proposed mechanism is a permanent change to social structure — the destruction of a commercially central, socially mobile group.`,
+     th:["persistence","institutions"], m:["cultural-transmission"], f:["history","colonialism"],
+     u:"The strongest case for very-long-run effects of a discrete historical shock."},
+
+    {t:"method", ti:"A catastrophic shock used as a natural experiment", s:"Acemoglu, Hassan & Robinson (2011) — Week 10",
+     b:`Holocaust intensity is proxied by the pre-war Jewish population share interacted with German occupation. Pre-war trends show no differential, supporting the claim that the variation is quasi-random with respect to prior economic trajectory.`,
+     th:["persistence"], m:[], f:["history","did-x"],
+     u:"A template for how economic history establishes causal long-run effects."},
+
+    {t:"evidence", ti:"Silicon Valley vs. Route 128: identical starts, opposite outcomes", s:"Saxenian (1994)",
+     b:`Two US high-tech regions with near-identical origins — university research plus postwar military spending — diverged sharply in the 1980s. Saxenian attributes this not to chance or endowments but to the industrial system: a network-based system (Silicon Valley) versus an independent-firm system (Route 128).`,
+     q:`Despite similar origins and technologies, these two regions evolved fundamentally distinct industrial systems after World War II.`,
+     c:`Saxenian (1994, p. 2)`,
+     th:["networks","technology","institutions"], m:["institutional-complementarity","network-externalities"], f:["luck","contingency","history"],
+     u:"The cleanest path-dependence case — fundamentals held constant, organisation decides the outcome."},
+
+    {t:"evidence", ti:"150,000 vs 50,000 jobs; the Fairchild family tree", s:"Saxenian (1994)",
+     b:`Between 1975 and 1990 Silicon Valley generated about 150,000 net new technology jobs — triple Route 128's. Of 31 semiconductor firms started in 1960s Silicon Valley, most traced their lineage to Fairchild (pp. 26, 31) — spinoff genealogy enabled by a high-mobility culture.`,
+     th:["networks","technology"], m:["spinoff-genealogy","network-externalities"], f:["luck","contingency","history"],
+     u:"Concrete numbers and the spinoff mechanism for a regional-divergence argument."},
+
+    {t:"evidence", ti:"Failed top-down imitations of Silicon Valley", s:"Saxenian (1994); modern evidence",
+     b:`Attempts to engineer a Silicon Valley by assembling the same physical inputs — Skolkovo in Russia, Cyberjaya in Malaysia — failed to reproduce the outcome. An institutional system is not transplantable: complementary institutions must co-evolve.`,
+     th:["networks","institutions"], m:["institutional-complementarity"], f:["did-x","history","culture"],
+     u:"To show institutional bundles cannot be copied, only grown — supports complementarity arguments."},
+
+    {t:"claim", ti:"Printing-press cities grew 60% faster, 1500–1600", s:"Dittmar (2011)",
+     b:`European cities that adopted the movable-type printing press in the 1400s grew about 60% faster over the next century than otherwise similar cities. The effect worked through cheaper information and human-capital externalities, not direct productivity in the printing sector.`,
+     th:["technology","trade"], m:["network-externalities","increasing-returns"], f:["did-x","contingency"],
+     u:"Did-X-cause-growth prompts; technology adoption and city growth."},
+
+    {t:"method", ti:"Distance from Mainz as an instrument for press adoption", s:"Dittmar (2011)",
+     b:`Printers trained in Mainz spread outward in concentric circles, so distance from Mainz strongly predicts early adoption but is unrelated to prior city growth. This instrument, plus the absence of a pre-trend, supports a causal reading of the printing-press effect.`,
+     th:["technology"], m:[], f:["did-x"],
+     u:"Evaluating the credibility of a technology-causes-growth claim."},
+
+    {t:"claim", ti:"Protestantism spread by distance and strategic neighbour interaction", s:"Cantoni (2012)",
+     b:`Across Holy Roman Empire territories, distance to Wittenberg is the strongest predictor of adopting Protestantism. Adoption was strategic — introducing the Reformation was less risky when powerful neighbours had already committed — producing wave-like spatial diffusion.`,
+     th:["religion","institutions"], m:["network-externalities"], f:["did-x","contingency"],
+     u:"Institutional and religious diffusion; how a transformative institution spreads across a landscape."},
+
+    {t:"claim", ti:"Peru's mining mita still depresses consumption today", s:"Dell (2010)",
+     b:`Inside the boundary of Spain's colonial mita — a forced mining-labour system, 1573–1812 — households today have around 25% lower consumption and more childhood stunting. The institution's effects persisted through land tenure and public-goods provision over two centuries.`,
+     th:["colonialism","persistence","institutions"], m:["elite-capture","institutional-complementarity"], f:["colonialism","reversal","history"],
+     u:"A within-country test of institutional persistence holding geography near-constant."},
+
+    {t:"method", ti:"Regression discontinuity at the mita boundary", s:"Dell (2010)",
+     b:`The mita applied on one side of a boundary and not the other, with communities otherwise similar. Comparing households just inside and just outside the boundary today isolates the institution's causal effect — geography and ethnicity vary smoothly across the line.`,
+     th:["colonialism","geography"], m:[], f:["colonialism","did-x","geog-inst"],
+     u:"The cleanest design for separating an institution's effect from geography."},
+
+    {t:"counter", ti:"Liebowitz-Margolis: lock-in is rarer than path-dependence theory claims", s:"Liebowitz & Margolis (1990, 1995)",
+     b:`Genuine third-degree lock-in — a sub-optimal outcome persisting despite known better alternatives — should be arbitraged away by markets. The standard rebuttal: concede this for consumer-technology standards (switchable by individuals) but hold the line for institutional and regional cases, which no single entrepreneur can buy out.`,
+     th:["technology","institutions"], m:["switching-costs","increasing-returns"], f:["luck","contingency","history"],
+     u:"The counter-argument paragraph in any path-dependence or lock-in essay."},
+
+    {t:"counter", ti:"Reversal of fortune strains pure-geography and pure-culture stories", s:"Counter to stable-factor explanations",
+     b:`Because geography and culture are roughly stable, neither can explain why the global income ranking inverted after 1500. Any explanation resting on a fixed factor must concede it cannot account for the reversal — this is the standard objection to Sachs-style geographic determinism.`,
+     th:["geography","culture","institutions"], m:["elite-capture"], f:["geog-inst","reversal","culture"],
+     u:"To rebut a geography-is-destiny or culture-is-destiny claim."},
+
+    {t:"counter", ti:"Selection and endogeneity — the generic threat to persistence claims", s:"General methodological counter",
+     b:`Any "X in the past causes Y today" claim faces the worry that an omitted, stable factor drives both, or that units selected into X for reasons related to Y. The defence is a credible natural experiment, instrument or discontinuity plus a pre-trend test — without one, persistence may be spurious.`,
+     th:["persistence","institutions"], m:[], f:["history","did-x","colonialism","luck"],
+     u:"The honest counter-argument to raise — then rebut — in any persistence essay."},
+
+    {t:"method", ti:"The causal-inference toolkit of economic history", s:"Across the syllabus",
+     b:`Modern economic history establishes causation with natural experiments (papal schism, the Holocaust), instrumental variables (distance from Mainz or Wittenberg, distance to slave ports), and regression discontinuity (the mita boundary) — each paired with a pre-trend test. Evaluate claims by the credibility of the design, not the size of the estimate.`,
+     th:["institutions"], m:[], f:["did-x","colonialism","history"],
+     u:"Whenever a prompt asks you to assess whether a causal claim is believable."},
+
+    {t:"method", ti:"'Evaluate' means take a position and say what would change it", s:"Marking criteria",
+     b:`An "evaluate" prompt requires a clear verdict — agree, disagree, or agree-with-qualification — defended with evidence and tested against the strongest counter-argument. A strong conclusion also states what evidence would change the verdict. Description without a verdict caps the mark.`,
+     th:[], m:[], f:["luck","colonialism","war-trade","geog-inst","culture","did-x","contingency","reversal","history"],
+     u:"Every essay — set your thesis and your falsification condition before writing."},
+
+    {t:"evidence", ti:"Four dimensions of incumbent response to disruption", s:"Moorsel et al. (2012)",
+     b:`Studying three Dutch newspaper firms, Moorsel et al. identify four dimensions of incumbent response to discontinuous change: timing (early/late), commitment size, commitment progression (continuous/intermittent) and how the capability gap is bridged (internal, alliance, acquisition). Route 128's incumbents showed the worst configuration; Silicon Valley's the best.`,
+     th:["technology","networks"], m:["creative-destruction"], f:["did-x","history"],
+     u:"To add fine-grained detail on why some incumbents adapt and others lock in."},
+
+    {t:"claim", ti:"Chance plus increasing returns produces lock-in of inferior technology", s:"Arthur (1989)",
+     b:`When technologies with increasing returns compete, insignificant early events can hand one an initial lead that compounds until it corners the market — even if a competing technology had superior long-run potential. The outcome is non-predictable, inflexible and possibly inefficient.`,
+     q:`A technology that by chance gains an early lead in adoption may eventually "corner the market" of potential adopters, with the other technologies becoming locked out.`,
+     c:`Arthur (1989, p. 116)`,
+     th:["technology","networks"], m:["increasing-returns","switching-costs"], f:["luck","contingency","did-x"],
+     u:"The formal model behind any 'small events, large consequences' argument."}
+  ];
+
+  // ── Build facet definitions from data presence ──
+  const FACETS = [
+    {key:"t",  label:"Type",      map:TYPE},
+    {key:"th", label:"Theme",     map:THEME},
+    {key:"m",  label:"Mechanism", map:MECH},
+    {key:"f",  label:"Family",    map:FAMILY}
+  ];
+
+  const active = {t:new Set(), th:new Set(), m:new Set(), f:new Set()};
+  let query = "";
+
+  // searchable text per item
+  DATA.forEach(function (d) {
+    let txt = [d.ti, d.b, d.s, d.q||"", d.c||"", d.u||""].join(" ");
+    txt += " " + (d.th||[]).map(function(k){return THEME[k]||k;}).join(" ");
+    txt += " " + (d.m||[]).map(function(k){return MECH[k]||k;}).join(" ");
+    txt += " " + (d.f||[]).map(function(k){return FAMILY[k]||k;}).join(" ");
+    txt += " " + (TYPE[d.t]||d.t);
+    d._txt = txt.toLowerCase();
+  });
+
+  // ── Render facet chips ──
+  const facetsEl = document.getElementById("eb-facets");
+  FACETS.forEach(function (facet) {
+    const present = new Set();
+    DATA.forEach(function (d) {
+      const v = d[facet.key];
+      if (Array.isArray(v)) v.forEach(function(x){present.add(x);});
+      else if (v) present.add(v);
+    });
+    const row = document.createElement("div");
+    row.className = "eb-facet-group";
+    const lab = document.createElement("span");
+    lab.className = "eb-facet-label";
+    lab.textContent = facet.label;
+    row.appendChild(lab);
+    Object.keys(facet.map).forEach(function (k) {
+      if (!present.has(k)) return;
+      const chip = document.createElement("span");
+      chip.className = "eb-chip";
+      chip.textContent = facet.map[k];
+      chip.setAttribute("data-facet", facet.key);
+      chip.setAttribute("data-key", k);
+      chip.addEventListener("click", function () {
+        const set = active[facet.key];
+        if (set.has(k)) { set.delete(k); chip.classList.remove("active"); }
+        else { set.add(k); chip.classList.add("active"); }
+        render();
+      });
+      row.appendChild(chip);
+    });
+    facetsEl.appendChild(row);
+  });
+
+  // ── Filter logic ──
+  function matches(d) {
+    // free text — every token must appear
+    if (query) {
+      const toks = query.toLowerCase().split(/\s+/).filter(Boolean);
+      for (let i=0;i<toks.length;i++) { if (d._txt.indexOf(toks[i]) === -1) return false; }
+    }
+    // facets — OR within group, AND across groups
+    if (active.t.size  && !active.t.has(d.t)) return false;
+    if (active.th.size && !(d.th||[]).some(function(x){return active.th.has(x);})) return false;
+    if (active.m.size  && !(d.m||[]).some(function(x){return active.m.has(x);})) return false;
+    if (active.f.size  && !(d.f||[]).some(function(x){return active.f.has(x);})) return false;
+    return true;
+  }
+
+  // ── Render results ──
+  const resultsEl = document.getElementById("eb-results");
+  const countEl = document.getElementById("eb-count");
+
+  function esc(s){ return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+  function card(d) {
+    let h = '<div class="eb-card" data-type="'+d.t+'">';
+    h += '<div class="eb-card-head">';
+    h += '<span class="eb-type eb-type-'+d.t+'">'+esc(TYPE[d.t]||d.t)+'</span>';
+    h += '<span class="eb-card-title">'+esc(d.ti)+'</span>';
+    h += '<span class="eb-card-source">— '+esc(d.s)+'</span>';
+    h += '</div>';
+    h += '<div class="eb-card-body">'+esc(d.b)+'</div>';
+    if (d.q) {
+      h += '<div class="eb-quote">"'+esc(d.q)+'"';
+      if (d.c) h += '<cite>'+esc(d.c)+'</cite>';
+      h += '</div>';
+    }
+    if (d.u) h += '<div class="eb-usewhen"><b>Use when:</b> '+esc(d.u)+'</div>';
+    h += '<div class="eb-card-tags">';
+    (d.th||[]).forEach(function(k){ h += '<span class="eb-minitag">'+esc(THEME[k]||k)+'</span>'; });
+    (d.m||[]).forEach(function(k){ h += '<span class="eb-minitag">'+esc(MECH[k]||k)+'</span>'; });
+    (d.f||[]).forEach(function(k){ h += '<span class="eb-minitag">'+esc(FAMILY[k]||k)+'</span>'; });
+    h += '</div></div>';
+    return h;
+  }
+
+  // stable display order: reframe, mechanism, claim, evidence, method, counter
+  const ORDER = {reframe:0, mechanism:1, claim:2, evidence:3, method:4, counter:5};
+
+  function render() {
+    const hits = DATA.filter(matches);
+    hits.sort(function(a,b){
+      const d = (ORDER[a.t]||9) - (ORDER[b.t]||9);
+      return d !== 0 ? d : a.ti.localeCompare(b.ti);
+    });
+    countEl.textContent = hits.length + " of " + DATA.length + " components";
+    if (hits.length === 0) {
+      resultsEl.innerHTML = '<div class="eb-empty">No components match. Try removing a filter or broadening your search.</div>';
+      return;
+    }
+    resultsEl.innerHTML = hits.map(card).join("");
+  }
+
+  // ── Wire up search + clear ──
+  document.getElementById("eb-search").addEventListener("input", function (e) {
+    query = e.target.value;
+    render();
+  });
+  document.getElementById("eb-clear").addEventListener("click", function () {
+    query = "";
+    document.getElementById("eb-search").value = "";
+    ["t","th","m","f"].forEach(function(k){ active[k].clear(); });
+    document.querySelectorAll(".eb-chip.active").forEach(function(c){ c.classList.remove("active"); });
+    render();
+  });
+
+  render();
+})();
+</script>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/ihelfrich\.github\.io\/advanced-econ-history");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>KCL 6SSPP363 · Advanced Topics in Economic History</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Built with Quarto</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

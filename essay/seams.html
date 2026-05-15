@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Worked Examples – Advanced Topics in Economic History</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-acf12a64177840b8d86f2d4f01b2e9fb.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-a83b9cbc7d5b937c0f740144d57f00a1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": true,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Advanced Topics in Economic History</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../argument-builder.html"> 
+<span class="menu-text">Argument Builder</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../evidence-bank.html"> 
+<span class="menu-text">Evidence Bank</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../prompt-families.html"> 
+<span class="menu-text">Prompt Families</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-readings" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Readings</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-readings">    
+        <li>
+    <a class="dropdown-item" href="../readings/core.html">
+ <span class="dropdown-text">Core Readings (Weeks 1–10)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../readings/additional.html">
+ <span class="dropdown-text">Additional Readings</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../corpus.html">
+ <span class="dropdown-text">Full Knowledge Corpus</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-reference" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Reference</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-reference">    
+        <li>
+    <a class="dropdown-item" href="../concepts.html">
+ <span class="dropdown-text">Concepts &amp; Mechanisms</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../essay/seams.html">
+ <span class="dropdown-text">Worked Examples</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../essay/marking.html">
+ <span class="dropdown-text">Marking Criteria</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#the-two-prompts-these-examples-address" id="toc-the-two-prompts-these-examples-address" class="nav-link active" data-scroll-target="#the-two-prompts-these-examples-address">The two prompts these examples address</a></li>
+  <li><a href="#seam-a1" id="toc-seam-a1" class="nav-link" data-scroll-target="#seam-a1">Seam A1 — Saxenian and Klepper: substrate and mechanism</a></li>
+  <li><a href="#seam-a2" id="toc-seam-a2" class="nav-link" data-scroll-target="#seam-a2">Seam A2 — Persistence is not the same as path dependence</a></li>
+  <li><a href="#seam-a3" id="toc-seam-a3" class="nav-link" data-scroll-target="#seam-a3">Seam A3 — The Schumpeter-Saxenian paradox</a></li>
+  <li><a href="#seam-a4" id="toc-seam-a4" class="nav-link" data-scroll-target="#seam-a4">Seam A4 — Liebowitz-Margolis: how serious is the critique?</a></li>
+  <li><a href="#seam-a5" id="toc-seam-a5" class="nav-link" data-scroll-target="#seam-a5">Seam A5 — Rapid technological change exposes, not breaks, path dependence</a></li>
+  <li><a href="#seam-a6" id="toc-seam-a6" class="nav-link" data-scroll-target="#seam-a6">Seam A6 — The prompt’s dichotomy is false</a></li>
+  <li><a href="#seam-a7" id="toc-seam-a7" class="nav-link" data-scroll-target="#seam-a7">Seam A7 — A&amp;R determinism vs.&nbsp;Pierson contingency</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content column-page-left" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Worked Examples</h1>
+<p class="subtitle lead">The method applied end-to-end — seven argument structures for two real prompts</p>
+</div>
+
+
+
+<div class="quarto-title-meta column-page-left">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Your words, not the site’s
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>These are <em>argument skeletons and analytical moves</em>, not prose to copy. KCL’s minimal-AI-use policy means your essay sentences must be your own. Verbatim quotes (with page numbers) are fine.</p>
+</div>
+</div>
+<p>This page shows the <a href="../argument-builder.html">Argument Builder method</a> worked through on two prompts that have actually appeared in this module. Each “seam” below is a place where the literature is in genuine tension — and each is a ready-made spine for an essay. Treat them as demonstrations: once you see the method applied, you can run it on any prompt using the <a href="../prompt-families.html">Prompt Families</a> and the <a href="../evidence-bank.html">Evidence Bank</a>.</p>
+<hr>
+<section id="the-two-prompts-these-examples-address" class="level2">
+<h2 class="anchored" data-anchor-id="the-two-prompts-these-examples-address">The two prompts these examples address</h2>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Colonialism prompt (2023–24):</strong> “Colonialism can explain why countries in sub-Saharan Africa currently have lower incomes per capita than countries in western Europe.” — Evaluate.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>“Only chance” prompt (earlier years):</strong> “Only chance can explain why some countries have done well economically while others have not.” — Evaluate.</p>
+</div>
+</div>
+<p><strong>One seam = one essay.</strong> Don’t try to use all seven. Pick one as your spine and develop it with precision.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Seam</th>
+<th>Core move</th>
+<th>Prompt family</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#seam-a1">A1</a></td>
+<td>Saxenian + Klepper = substrate + mechanism</td>
+<td>Luck vs.&nbsp;structure</td>
+<td>“only chance”</td>
+</tr>
+<tr class="even">
+<td><a href="#seam-a2">A2</a></td>
+<td>Persistence ≠ path dependence</td>
+<td>Does history matter?</td>
+<td>any persistence claim</td>
+</tr>
+<tr class="odd">
+<td><a href="#seam-a3">A3</a></td>
+<td>The Schumpeter-Saxenian paradox</td>
+<td>Contingency</td>
+<td>“only chance” / technology</td>
+</tr>
+<tr class="even">
+<td><a href="#seam-a4">A4</a></td>
+<td>The Liebowitz-Margolis critique</td>
+<td>Luck vs.&nbsp;structure</td>
+<td>sceptic position</td>
+</tr>
+<tr class="odd">
+<td><a href="#seam-a5">A5</a></td>
+<td>Rapid change exposes lock-in</td>
+<td>Does history matter?</td>
+<td>“only chance” / modern evidence</td>
+</tr>
+<tr class="even">
+<td><a href="#seam-a6"><strong>A6</strong></a></td>
+<td><strong>The dichotomy is false (meta-move)</strong></td>
+<td>Luck vs.&nbsp;structure</td>
+<td><strong>“only chance” — highest leverage</strong></td>
+</tr>
+<tr class="odd">
+<td><a href="#seam-a7">A7</a></td>
+<td>A&amp;R determinism vs.&nbsp;Pierson contingency</td>
+<td>Geography vs.&nbsp;institutions</td>
+<td>colonialism / scale</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+<section id="seam-a1" class="level2">
+<h2 class="anchored" data-anchor-id="seam-a1">Seam A1 — Saxenian and Klepper: substrate and mechanism</h2>
+<div class="seam-card">
+<section id="the-tension" class="level3">
+<h3 class="anchored" data-anchor-id="the-tension">The tension</h3>
+<p>Saxenian explains Silicon Valley’s persistence through <em>culture and networks</em> (open labour markets, cross-firm trust, university permeability). Klepper’s work on Detroit and Akron argues regional persistence is mechanically explained by <em>firm genealogy</em>: employees of incumbents leave to found spinoffs nearby. Klepper’s challenging finding — firms inside a cluster don’t outperform startups from outside — suggests Marshallian agglomeration externalities aren’t doing the work.</p>
+</section>
+<section id="the-resolution" class="level3">
+<h3 class="anchored" data-anchor-id="the-resolution">The resolution</h3>
+<p>Treat them as <strong>substrate and mechanism</strong>. Klepper supplies the <em>transmission channel</em> (who founds where); Saxenian supplies the <em>enabling conditions</em> (high mobility norms, operator-VCs, cross-firm gossip) that make spinning out feasible. On Route 128, identical genealogy potential was <em>inhibited</em> by secrecy, long tenure and conservative VC. Saxenian’s culture is <em>necessary</em> for Klepper’s mechanism to operate.</p>
+</section>
+<section id="what-to-cite" class="level3">
+<h3 class="anchored" data-anchor-id="what-to-cite">What to cite</h3>
+<p>Saxenian (1994, p.&nbsp;31) — the Fairchild family tree poster. Saxenian (p.&nbsp;26) — 31 semiconductor firms, majority from Fairchild. Pierson (2000) for the increasing-returns framing.</p>
+</section>
+<section id="the-payoff" class="level3">
+<h3 class="anchored" data-anchor-id="the-payoff">The payoff</h3>
+<p>Converting an apparent head-to-head into a unified explanation. Graders reward this move.</p>
+</section>
+</div>
+<hr>
+</section>
+<section id="seam-a2" class="level2">
+<h2 class="anchored" data-anchor-id="seam-a2">Seam A2 — Persistence is not the same as path dependence</h2>
+<div class="seam-card seam-best">
+<section id="the-tension-1" class="level3">
+<h3 class="anchored" data-anchor-id="the-tension-1">The tension</h3>
+<p>Pierson (Week 4), Nunn (Week 7) and Voigtländer-Voth (Week 3) are often grouped as “history matters” papers. They shouldn’t be — they describe different mechanisms.</p>
+</section>
+<section id="the-distinction" class="level3">
+<h3 class="anchored" data-anchor-id="the-distinction">The distinction</h3>
+<p><strong>Path dependence</strong> (Pierson, Saxenian, Arthur) works through <em>increasing-returns feedback</em> — each step makes reversal costlier; the system compounds.</p>
+<p><strong>Persistence via transmission</strong> (Nunn, Voigtländer-Voth, A-H-R Week 10) works through <em>inheritance without compounding</em> — parents teach children distrust, or a community is permanently destroyed. No feedback loop makes change progressively harder; there is just generational transfer.</p>
+</section>
+<section id="why-it-matters" class="level3">
+<h3 class="anchored" data-anchor-id="why-it-matters">Why it matters</h3>
+<p>The mechanisms have different policy implications. Path-dependent systems can in principle be re-engineered (Saxenian, 1994, p.&nbsp;162). Transmission-persistence systems need generational change. <strong>A 2:1 conflates them; a first separates them.</strong></p>
+</section>
+<section id="what-to-cite-1" class="level3">
+<h3 class="anchored" data-anchor-id="what-to-cite-1">What to cite</h3>
+<p>Pierson (2000, p.&nbsp;251) for the definition. Nunn (2008) for slave-trade persistence. Voigtländer-Voth (2013) for antisemitism-via-memory. A-H-R (2011) for the Holocaust.</p>
+</section>
+</div>
+<hr>
+</section>
+<section id="seam-a3" class="level2">
+<h2 class="anchored" data-anchor-id="seam-a3">Seam A3 — The Schumpeter-Saxenian paradox</h2>
+<div class="seam-card">
+<section id="the-tension-2" class="level3">
+<h3 class="anchored" data-anchor-id="the-tension-2">The tension</h3>
+<p>Schumpeter (1943) says capitalism’s distinctive feature is the ceaseless replacement of incumbents by innovators. If rapid technological change is the norm, path-dependent regional advantages should be <em>destroyed</em>. Yet Saxenian observes the opposite: rapid change in the 1980s <em>strengthened</em> Silicon Valley and <em>revealed</em> Route 128’s lock-in.</p>
+</section>
+<section id="the-resolution-1" class="level3">
+<h3 class="anchored" data-anchor-id="the-resolution-1">The resolution</h3>
+<p>Separate <em>firm-level</em> creative destruction from <em>regional</em> path dependence. The Fairchild family tree is creative destruction at the firm level — Fairchild destroyed, replaced by Intel, AMD, LSI Logic. But the <em>region</em> persisted; each spinoff generation deepened the network. Route 128 had <em>less</em> firm-level destruction (DEC, Wang held on too long) and lost the region. Schumpeter’s mechanism, at the firm level, <em>reinforces</em> Saxenian’s regional path dependence.</p>
+</section>
+<section id="key-passage" class="level3">
+<h3 class="anchored" data-anchor-id="key-passage">Key passage</h3>
+<blockquote class="blockquote">
+<p>“Corporations that invested in dedicated equipment and specialized worker skills find themselves locked in to obsolete technologies and markets, while hierarchical structures limit their ability to adapt quickly as conditions change.” (Saxenian, 1994, p.&nbsp;9)</p>
+</blockquote>
+</section>
+<section id="post-2010-confirmation" class="level3">
+<h3 class="anchored" data-anchor-id="post-2010-confirmation">Post-2010 confirmation</h3>
+<p>OpenAI, Anthropic, Scale AI — all in San Francisco. The most rapid technological change of recent decades <em>concentrated</em> in Silicon Valley rather than dispersing.</p>
+</section>
+</div>
+<hr>
+</section>
+<section id="seam-a4" class="level2">
+<h2 class="anchored" data-anchor-id="seam-a4">Seam A4 — Liebowitz-Margolis: how serious is the critique?</h2>
+<div class="seam-card">
+<section id="the-tension-3" class="level3">
+<h3 class="anchored" data-anchor-id="the-tension-3">The tension</h3>
+<p>Liebowitz &amp; Margolis (1990, 1995) argue genuine third-degree lock-in is empirically rare because markets arbitrage it away. Their target: QWERTY. If Dvorak were superior, an entrepreneur could train a Dvorak workforce and profit. That this hasn’t happened suggests the lock-in is illusory.</p>
+</section>
+<section id="the-resolution-2" class="level3">
+<h3 class="anchored" data-anchor-id="the-resolution-2">The resolution</h3>
+<p>Concede on consumer-technology standards (individual switching is viable) and argue Saxenian’s mechanisms are immune to the arbitrage argument. Silicon Valley’s path dependence runs through (1) cultural norms about labour mobility, (2) operator-VC funding architectures built over decades, (3) university-firm permeability (Stanford Industrial Park since 1951), (4) supplier-ecosystem complementarities. None is arbitrageable by a single entrepreneur. The critique narrows the <em>domain</em> of path dependence; it doesn’t dissolve it for institutional-regional cases.</p>
+</section>
+<section id="what-to-cite-2" class="level3">
+<h3 class="anchored" data-anchor-id="what-to-cite-2">What to cite</h3>
+<p>Arthur (1989) for the formal model. Saxenian (1994, pp.&nbsp;2–8) for the non-arbitrageable institutional mechanisms.</p>
+</section>
+</div>
+<hr>
+</section>
+<section id="seam-a5" class="level2">
+<h2 class="anchored" data-anchor-id="seam-a5">Seam A5 — Rapid technological change exposes, not breaks, path dependence</h2>
+<div class="seam-card">
+<section id="the-tension-4" class="level3">
+<h3 class="anchored" data-anchor-id="the-tension-4">The tension</h3>
+<p>A naive reading predicts rapid technological change should <em>break</em> path-dependent advantages by clearing incumbents and opening space for new geographies. The 2020–2023 Austin/Miami tech exodus looked like a real-time test.</p>
+</section>
+<section id="the-resolution-3" class="level3">
+<h3 class="anchored" data-anchor-id="the-resolution-3">The resolution</h3>
+<p>Rapid change does the <em>opposite</em>: it <strong>exposes</strong> lock-in. In stable times Route 128’s vertical integration was an advantage; in volatile times a liability. The lock-in was always there; volatility revealed it. The 2020–2023 dispersion reversed by 2025; AI clustering concentrated <em>more</em> tightly in San Francisco.</p>
+</section>
+<section id="the-strongest-version" class="level3">
+<h3 class="anchored" data-anchor-id="the-strongest-version">The strongest version</h3>
+<p>Rapid change is the <em>test</em> of which path-dependent system fits its era. Saxenian’s network system fit the 1980s shift to networking and PCs; Route 128’s hierarchy did not. Either way, path dependence is the explanatory frame, not the casualty.</p>
+</section>
+<section id="saxenian-on-this-directly" class="level3">
+<h3 class="anchored" data-anchor-id="saxenian-on-this-directly">Saxenian on this directly</h3>
+<blockquote class="blockquote">
+<p>“As a native of the Boston area, I may wish that the Route 128 region turns itself around quickly; as a scholar, I know that it is likely to take decades to overcome the management practices, culture, and institutions that have hindered the region in the past.” (1996 preface, p.&nbsp;ix)</p>
+</blockquote>
+</section>
+</div>
+<hr>
+</section>
+<section id="seam-a6" class="level2">
+<h2 class="anchored" data-anchor-id="seam-a6">Seam A6 — The prompt’s dichotomy is false</h2>
+<div class="seam-card seam-best">
+<section id="the-meta-move-highest-leverage-for-the-only-chance-prompt" class="level3">
+<h3 class="anchored" data-anchor-id="the-meta-move-highest-leverage-for-the-only-chance-prompt">The meta-move (highest leverage for the “only chance” prompt)</h3>
+<p>The prompt treats chance and structural explanation as opposites. They are not. <strong>Path dependence is precisely the framework in which chance events get amplified, through self-reinforcing mechanisms, into large and durable inequalities.</strong> Chance is necessary (the spark) but not sufficient (the kindling must be there). Without amplifying mechanisms — increasing returns, network externalities, spinoff genealogy, institutional complementarity — chance events wash out.</p>
+</section>
+<section id="how-to-open-your-essay" class="level3">
+<h3 class="anchored" data-anchor-id="how-to-open-your-essay">How to open your essay</h3>
+<p>Reframe the prompt before answering it. Argue that “only chance” and “structural determinism” are not the only options; path dependence occupies a third position.</p>
+</section>
+<section id="the-saxenian-illustration" class="level3">
+<h3 class="anchored" data-anchor-id="the-saxenian-illustration">The Saxenian illustration</h3>
+<p>Identical chance events (Shockley’s move to Palo Alto, MIT spinoffs in Boston) produced wildly different outcomes because the surrounding industrial systems amplified them differently. Same spark; different kindling.</p>
+</section>
+<section id="what-to-cite-3" class="level3">
+<h3 class="anchored" data-anchor-id="what-to-cite-3">What to cite</h3>
+<p>Pierson (2000, p.&nbsp;251) — “large consequences may result from relatively small or contingent events.” Arthur (1989) — the formal model. Saxenian (1994, pp.&nbsp;1–8) — the empirical case.</p>
+</section>
+</div>
+<hr>
+</section>
+<section id="seam-a7" class="level2">
+<h2 class="anchored" data-anchor-id="seam-a7">Seam A7 — A&amp;R determinism vs.&nbsp;Pierson contingency</h2>
+<div class="seam-card">
+<section id="the-tension-5" class="level3">
+<h3 class="anchored" data-anchor-id="the-tension-5">The tension</h3>
+<p>A&amp;R (Weeks 1, 8, 10) offer a relatively <em>deterministic</em> framework — geography, colonial origins and elite power dynamics drive everything. Pierson and Saxenian foreground contingency: small events at critical junctures get amplified into durable trajectories.</p>
+</section>
+<section id="the-resolution-4" class="level3">
+<h3 class="anchored" data-anchor-id="the-resolution-4">The resolution</h3>
+<p>These operate at <strong>different scales</strong>. A&amp;R’s determinism works at the <em>country</em> scale and <em>century</em> timeframes — fundamentals swamp contingency. Pierson-Saxenian contingency works at the <em>regional</em> scale and <em>decade</em> timeframes — fundamentals are equalised, so contingency has room to matter. Both can be true; they answer questions at different levels of aggregation.</p>
+</section>
+<section id="application-to-the-colonialism-prompt" class="level3">
+<h3 class="anchored" data-anchor-id="application-to-the-colonialism-prompt">Application to the colonialism prompt</h3>
+<p>For the colonialism prompt (about <em>countries</em>), A&amp;R-style institutional persistence is the directly relevant frame. Saxenian gets cited as a within-country case showing that even when fundamentals are equalised, <em>organisational choices</em> compound into divergent outcomes — reinforcing the persistence point without displacing the country-level evidence.</p>
+</section>
+<section id="what-to-cite-4" class="level3">
+<h3 class="anchored" data-anchor-id="what-to-cite-4">What to cite</h3>
+<p>A&amp;R (2005, Week 1) for the Atlantic-trade mechanism. Nunn (2008, Week 7) for Africa-specific persistence. Pierson (2000) for contingency at critical junctures. Saxenian as supporting illustration.</p>
+</section>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/ihelfrich\.github\.io\/advanced-econ-history");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>KCL 6SSPP363 · Advanced Topics in Economic History</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Built with Quarto</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Argument Builder – Advanced Topics in Economic History</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-acf12a64177840b8d86f2d4f01b2e9fb.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a83b9cbc7d5b937c0f740144d57f00a1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": true,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Advanced Topics in Economic History</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./argument-builder.html" aria-current="page"> 
+<span class="menu-text">Argument Builder</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./evidence-bank.html"> 
+<span class="menu-text">Evidence Bank</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./prompt-families.html"> 
+<span class="menu-text">Prompt Families</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-readings" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Readings</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-readings">    
+        <li>
+    <a class="dropdown-item" href="./readings/core.html">
+ <span class="dropdown-text">Core Readings (Weeks 1–10)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./readings/additional.html">
+ <span class="dropdown-text">Additional Readings</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./corpus.html">
+ <span class="dropdown-text">Full Knowledge Corpus</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-reference" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Reference</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-reference">    
+        <li>
+    <a class="dropdown-item" href="./concepts.html">
+ <span class="dropdown-text">Concepts &amp; Mechanisms</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./essay/seams.html">
+ <span class="dropdown-text">Worked Examples</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./essay/marking.html">
+ <span class="dropdown-text">Marking Criteria</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#why-a-method" id="toc-why-a-method" class="nav-link active" data-scroll-target="#why-a-method">Why a method?</a></li>
+  <li><a href="#step-1" id="toc-step-1" class="nav-link" data-scroll-target="#step-1">Step 1 — Decode the prompt</a>
+  <ul class="collapse">
+  <li><a href="#what-is-it-really-asking" id="toc-what-is-it-really-asking" class="nav-link" data-scroll-target="#what-is-it-really-asking"><span class="step-num">1</span> What is it really asking?</a></li>
+  </ul></li>
+  <li><a href="#step-2" id="toc-step-2" class="nav-link" data-scroll-target="#step-2">Step 2 — Match it to a prompt family</a>
+  <ul class="collapse">
+  <li><a href="#which-known-debate-is-this" id="toc-which-known-debate-is-this" class="nav-link" data-scroll-target="#which-known-debate-is-this"><span class="step-num">2</span> Which known debate is this?</a></li>
+  </ul></li>
+  <li><a href="#step-3" id="toc-step-3" class="nav-link" data-scroll-target="#step-3">Step 3 — Choose your position and your reframe</a>
+  <ul class="collapse">
+  <li><a href="#take-a-side-but-reframe-first" id="toc-take-a-side-but-reframe-first" class="nav-link" data-scroll-target="#take-a-side-but-reframe-first"><span class="step-num">3</span> Take a side — but reframe first</a></li>
+  </ul></li>
+  <li><a href="#step-4" id="toc-step-4" class="nav-link" data-scroll-target="#step-4">Step 4 — Pick two or three mechanisms</a>
+  <ul class="collapse">
+  <li><a href="#name-the-engine-dont-just-gesture-at-it" id="toc-name-the-engine-dont-just-gesture-at-it" class="nav-link" data-scroll-target="#name-the-engine-dont-just-gesture-at-it"><span class="step-num">4</span> Name the engine, don’t just gesture at it</a></li>
+  </ul></li>
+  <li><a href="#step-5" id="toc-step-5" class="nav-link" data-scroll-target="#step-5">Step 5 — Pick your evidence cases</a>
+  <ul class="collapse">
+  <li><a href="#two-cases-developed-not-ten-listed" id="toc-two-cases-developed-not-ten-listed" class="nav-link" data-scroll-target="#two-cases-developed-not-ten-listed"><span class="step-num">5</span> Two cases, developed — not ten, listed</a></li>
+  </ul></li>
+  <li><a href="#step-6" id="toc-step-6" class="nav-link" data-scroll-target="#step-6">Step 6 — Pick your counter-argument and rebut it</a>
+  <ul class="collapse">
+  <li><a href="#anticipate-the-challenge" id="toc-anticipate-the-challenge" class="nav-link" data-scroll-target="#anticipate-the-challenge"><span class="step-num">6</span> Anticipate the challenge</a></li>
+  </ul></li>
+  <li><a href="#the-1000-word-skeleton" id="toc-the-1000-word-skeleton" class="nav-link" data-scroll-target="#the-1000-word-skeleton">The 1,000-word skeleton</a></li>
+  <li><a href="#worked-example-a-prompt-you-have-not-seen" id="toc-worked-example-a-prompt-you-have-not-seen" class="nav-link" data-scroll-target="#worked-example-a-prompt-you-have-not-seen">Worked example — a prompt you have <em>not</em> seen</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content column-page-left" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Argument Builder</h1>
+<p class="subtitle lead">A six-step method for turning any prompt into a structured 1,000-word essay</p>
+</div>
+
+
+
+<div class="quarto-title-meta column-page-left">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Your words, not the site’s
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This page gives you a <em>method</em> and pointers to <em>material</em>. It never gives you essay prose. KCL’s minimal-AI-use policy means the sentences in your essay must be written by you. Verbatim quotes from readings are fine, with page numbers.</p>
+</div>
+</div>
+<hr>
+<section id="why-a-method" class="level2">
+<h2 class="anchored" data-anchor-id="why-a-method">Why a method?</h2>
+<p>You can’t predict the exact essay or exam prompt. But the prompts in this module are not random — they are variations on a small number of recurring debates. A method lets you walk into <em>any</em> prompt and know what to do. The six steps below take you from a cold prompt to a structured argument in about twenty minutes of planning.</p>
+<hr>
+</section>
+<section id="step-1" class="level2">
+<h2 class="anchored" data-anchor-id="step-1">Step 1 — Decode the prompt</h2>
+<section id="what-is-it-really-asking" class="level3 step-box">
+<h3 class="anchored" data-anchor-id="what-is-it-really-asking"><span class="step-num">1</span> What is it really asking?</h3>
+<p>Before writing anything, answer three questions on paper:</p>
+<p><strong>(a) What is the underlying causal claim?</strong> Strip the prompt to its core. “Colonialism explains African poverty” → the claim is <em>historical event X causes present outcome Y</em>. “Only chance explains divergence” → the claim is <em>outcomes are random, not structural</em>.</p>
+<p><strong>(b) What dichotomy is the prompt smuggling in?</strong> Most prompts present a false either/or. “Chance <em>or</em> structure.” “War <em>or</em> trade.” “Geography <em>or</em> institutions.” The single most powerful move in this module is to <strong>refuse the dichotomy</strong> and show the two sides interact. Spot the dichotomy now so you can dismantle it later.</p>
+<p><strong>(c) What is the unit and the timescale?</strong> Is the prompt about <em>countries</em> or <em>regions</em> or <em>firms</em>? Over <em>centuries</em> or <em>decades</em>? This matters: deterministic institutional stories (Acemoglu-Robinson) work best at the country/century scale; contingency and path-dependence stories (Pierson, Saxenian) work best at the region/decade scale. Pick evidence that matches the scale the prompt sets.</p>
+</section>
+<hr>
+</section>
+<section id="step-2" class="level2">
+<h2 class="anchored" data-anchor-id="step-2">Step 2 — Match it to a prompt family</h2>
+<section id="which-known-debate-is-this" class="level3 step-box">
+<h3 class="anchored" data-anchor-id="which-known-debate-is-this"><span class="step-num">2</span> Which known debate is this?</h3>
+<p>Go to <strong><a href="./prompt-families.html">Prompt Families</a></strong>. Almost every prompt in this module is a version of one of ten recurring types — luck vs.&nbsp;structure, colonialism and extraction, war vs.&nbsp;trade, geography vs.&nbsp;institutions, culture as explanation, did-X-cause-growth, contingency and critical junctures, reversal of fortune, does-history-matter, and institutions and growth.</p>
+<p>Each family page gives you: the trap to avoid, the key analytical move, the go-to mechanisms, the go-to papers, and the strongest counter-argument. Identifying the family means you are no longer starting from scratch — you are running a known play.</p>
+<p>If a prompt seems to sit between two families, that is useful: it usually means the best essay draws on both.</p>
+</section>
+<hr>
+</section>
+<section id="step-3" class="level2">
+<h2 class="anchored" data-anchor-id="step-3">Step 3 — Choose your position and your reframe</h2>
+<section id="take-a-side-but-reframe-first" class="level3 step-box">
+<h3 class="anchored" data-anchor-id="take-a-side-but-reframe-first"><span class="step-num">3</span> Take a side — but reframe first</h3>
+<p>The prompt says <strong>“evaluate”</strong>. That means you must reach a clear verdict: agree, disagree, or (most often) agree-with-qualification. A descriptive essay that just lists what authors said will not pass 60.</p>
+<p>But before you pick a side, <strong>reframe the question</strong> so you are answering on better ground. The standard reframe in this module:</p>
+<blockquote class="blockquote">
+<p>The prompt offers chance <em>or</em> structure. The honest answer is that <strong>path dependence is the framework in which chance and structure combine</strong> — small contingent events get amplified by self-reinforcing mechanisms into large, durable outcomes. Chance is necessary but not sufficient.</p>
+</blockquote>
+<p>Your thesis sentence should state both the reframe and your verdict. Example shape: <em>“The claim is half right: [X] mattered, but only because [mechanism] amplified it; without that mechanism the same [X] elsewhere produced nothing.”</em></p>
+</section>
+<hr>
+</section>
+<section id="step-4" class="level2">
+<h2 class="anchored" data-anchor-id="step-4">Step 4 — Pick two or three mechanisms</h2>
+<section id="name-the-engine-dont-just-gesture-at-it" class="level3 step-box">
+<h3 class="anchored" data-anchor-id="name-the-engine-dont-just-gesture-at-it"><span class="step-num">4</span> Name the engine, don’t just gesture at it</h3>
+<p>Weak essays say “history matters” or “path dependence explains it.” Strong essays name the <strong>specific mechanism</strong> doing the work. Open the <strong><a href="./evidence-bank.html">Evidence Bank</a></strong>, filter by <code>type: Mechanism</code>, and pick the two or three that fit your prompt:</p>
+<ul>
+<li><strong>Increasing returns</strong> (Arthur, Pierson) — adoption breeds adoption; reversal gets costlier</li>
+<li><strong>Network externalities</strong> (Katz-Shapiro) — value rises with the number of users; markets tip</li>
+<li><strong>Credible commitment</strong> (North-Weingast, A&amp;R franchise) — institutions that bind the ruler unlock investment</li>
+<li><strong>Elite capture / extractive equilibria</strong> (Acemoglu-Robinson) — those with power use it to keep it</li>
+<li><strong>Cultural transmission</strong> (Nunn, Voigtländer-Voth) — beliefs and distrust inherited across generations</li>
+<li><strong>Institutional complementarity</strong> (Pierson, Saxenian) — institutions reinforce each other; changing one destabilises the set</li>
+<li><strong>Critical junctures</strong> (Pierson, Stasavage) — brief windows where contingent events set a long trajectory</li>
+</ul>
+<p>Naming the mechanism is what separates a 2:1 from a first. Be specific.</p>
+</section>
+<hr>
+</section>
+<section id="step-5" class="level2">
+<h2 class="anchored" data-anchor-id="step-5">Step 5 — Pick your evidence cases</h2>
+<section id="two-cases-developed-not-ten-listed" class="level3 step-box">
+<h3 class="anchored" data-anchor-id="two-cases-developed-not-ten-listed"><span class="step-num">5</span> Two cases, developed — not ten, listed</h3>
+<p>At 1,000 words you do not have room to cite the whole syllabus. Pick <strong>one or two empirical cases</strong> and develop them properly: what is the claim, what is the evidence, how was causality established, what does it show.</p>
+<p>In the <strong><a href="./evidence-bank.html">Evidence Bank</a></strong>, filter by <code>type: Evidence</code> plus the theme of your prompt. Strong cases are ones where the author used a real identification strategy — a natural experiment, an instrument, a discontinuity — because you can then say <em>why</em> the evidence is credible, not just <em>what</em> it found.</p>
+<p>A within-country case (Saxenian, Dell) and a cross-country case (Nunn, A&amp;R) together are powerful: the first shows the mechanism cleanly with fundamentals held constant, the second shows it operates at the scale the prompt asks about.</p>
+</section>
+<hr>
+</section>
+<section id="step-6" class="level2">
+<h2 class="anchored" data-anchor-id="step-6">Step 6 — Pick your counter-argument and rebut it</h2>
+<section id="anticipate-the-challenge" class="level3 step-box">
+<h3 class="anchored" data-anchor-id="anticipate-the-challenge"><span class="step-num">6</span> Anticipate the challenge</h3>
+<p>The marking criteria explicitly reward essays that “anticipate potential counter-arguments and show why these do not undermine your proposed study.” Find your counter in the <strong><a href="./evidence-bank.html">Evidence Bank</a></strong> (<code>type: Counter-argument</code>) — for example:</p>
+<ul>
+<li><strong>Selection</strong> — were the places that “selected into” the bad outcome already worse to begin with? (the standard objection to Nunn)</li>
+<li><strong>Liebowitz-Margolis</strong> — is the lock-in real, or would markets arbitrage it away?</li>
+<li><strong>Reversal of fortune</strong> — formerly rich places are now poor, which strains pure-geography stories</li>
+<li><strong>Scale mismatch</strong> — a mechanism shown for regions may not transfer to countries</li>
+</ul>
+<p>Then rebut it: concede what is fair, and show why your argument survives. A paragraph that handles the strongest objection honestly is worth more than another paragraph of supporting evidence.</p>
+</section>
+<hr>
+</section>
+<section id="the-1000-word-skeleton" class="level2">
+<h2 class="anchored" data-anchor-id="the-1000-word-skeleton">The 1,000-word skeleton</h2>
+<p>Once you have the six pieces, the structure writes itself:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 34%">
+<col style="width: 26%">
+<col style="width: 38%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Section</th>
+<th>Words</th>
+<th>Contains</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Introduction</strong></td>
+<td>~120</td>
+<td>The reframe (Step 3) + your explicit thesis/verdict</td>
+</tr>
+<tr class="even">
+<td><strong>Framework</strong></td>
+<td>~150</td>
+<td>Your two or three mechanisms (Step 4), defined precisely</td>
+</tr>
+<tr class="odd">
+<td><strong>Main case</strong></td>
+<td>~300</td>
+<td>Your strongest evidence case (Step 5), developed in full</td>
+</tr>
+<tr class="even">
+<td><strong>Second case / scale</strong></td>
+<td>~200</td>
+<td>A contrasting case that confirms the mechanism at a different scale</td>
+</tr>
+<tr class="odd">
+<td><strong>Counter-argument</strong></td>
+<td>~150</td>
+<td>The objection (Step 6) + your rebuttal</td>
+</tr>
+<tr class="even">
+<td><strong>Conclusion</strong></td>
+<td>~80</td>
+<td>Restate the verdict; name what evidence would change your mind</td>
+</tr>
+</tbody>
+</table>
+<p>Footnotes count toward the 1,000 words. References do not. Each graph or table counts as 50 words.</p>
+<hr>
+</section>
+<section id="worked-example-a-prompt-you-have-not-seen" class="level2">
+<h2 class="anchored" data-anchor-id="worked-example-a-prompt-you-have-not-seen">Worked example — a prompt you have <em>not</em> seen</h2>
+<p>To show the method on something other than the two known prompts, take a fresh one:</p>
+<blockquote class="blockquote">
+<p><strong>“Geography, not institutions, is the fundamental cause of why some nations are rich and others poor.” Evaluate.</strong></p>
+</blockquote>
+<p><strong>Step 1 — Decode.</strong> The causal claim: physical geography (climate, disease, soil, coastline) determines income. The smuggled dichotomy: geography <em>versus</em> institutions, as if only one can be “fundamental”. Unit: countries; timescale: centuries. So country/century-scale evidence is what we need.</p>
+<p><strong>Step 2 — Family.</strong> This is the <em>Geography vs.&nbsp;institutions</em> family (see <a href="./prompt-families.html">Prompt Families</a>). The known play: concede geography’s <em>proximate</em> role, then argue institutions are the <em>deeper</em> cause, with the reversal-of-fortune evidence as the hinge.</p>
+<p><strong>Step 3 — Position &amp; reframe.</strong> Reframe: the question is not which factor acts alone, but whether geography works <em>directly</em> or <em>through</em> the institutions it helped shape. Verdict: the claim is wrong as stated — geography matters largely because it influenced which institutions formed.</p>
+<p><strong>Step 4 — Mechanisms.</strong> Elite capture / extractive equilibria (A&amp;R): colonisers built extractive institutions where the disease environment discouraged settlement. Credible commitment (North-Weingast): inclusive institutions unlock investment. Critical junctures: colonisation was the window where geography fed into institutional choice.</p>
+<p><strong>Step 5 — Evidence.</strong> Main case: A&amp;R-style reversal of fortune — places that were <em>rich</em> in 1500 (Mughal India, Aztec Mexico) are <em>poor</em> now, the opposite of what a stable-geography story predicts. Second case: Dell’s mita — within one country, holding geography almost constant across a boundary, the <em>institution</em> of forced labour still depresses income today.</p>
+<p><strong>Step 6 — Counter.</strong> The counter: malaria and tropical agriculture have direct productivity effects (the Sachs position). Rebuttal: concede the direct channel exists, but note it cannot explain the <em>reversal</em> — geography did not flip, so a purely geographic story cannot explain why the global income ranking inverted.</p>
+<p><strong>Skeleton.</strong> Intro states the reframe and verdict; framework defines extractive vs.&nbsp;inclusive institutions and credible commitment; main section runs reversal of fortune; second section runs the mita as a within-country test; counter-argument handles Sachs; conclusion gives the verdict and says the decisive evidence would be a setting where geography varies but institutions are held fixed.</p>
+<p>That is a complete, first-class-shaped plan for a prompt that appears nowhere else on this site. The method is the point.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/ihelfrich\.github\.io\/advanced-econ-history");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>KCL 6SSPP363 · Advanced Topics in Economic History</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Built with Quarto</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

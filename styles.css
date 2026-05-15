@@ -1,0 +1,301 @@
+/* ── Core colour tokens ── */
+:root {
+  --accent: #2c6fad;
+  --accent-light: #e8f1f9;
+  --tag-path:   #2c6fad;
+  --tag-inst:   #6a3d9a;
+  --tag-colot:  #b5651d;
+  --tag-demo:   #2d8653;
+  --tag-net:    #b5651d;
+  --week-badge: #555;
+}
+
+/* ── Paper cards ── */
+.paper-card {
+  border: 1px solid #dde3ea;
+  border-radius: 8px;
+  padding: 1.1rem 1.3rem;
+  margin-bottom: 1.4rem;
+  background: #fafbfc;
+}
+.paper-card h3 {
+  margin-top: 0;
+  font-size: 1.05rem;
+}
+.paper-card .paper-meta {
+  color: #555;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+.paper-card .paper-abstract {
+  font-size: 0.92rem;
+  margin-bottom: 0.7rem;
+}
+.paper-card .paper-links a {
+  margin-right: 0.8rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* ── Tags ── */
+.tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 4px;
+  margin-right: 4px;
+  margin-bottom: 4px;
+  letter-spacing: 0.02em;
+}
+.tag-path  { background: #dbeafe; color: var(--tag-path);  }
+.tag-inst  { background: #ede9fe; color: var(--tag-inst);  }
+.tag-colon { background: #fef3c7; color: var(--tag-colot); }
+.tag-demo  { background: #d1fae5; color: var(--tag-demo);  }
+.tag-net   { background: #fce8d1; color: var(--tag-net);   }
+.tag-war   { background: #fee2e2; color: #b91c1c; }
+.tag-trade { background: #f0fdf4; color: #166534; }
+
+/* ── Week badge ── */
+.week-badge {
+  display: inline-block;
+  background: var(--week-badge);
+  color: white;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 12px;
+  margin-right: 0.5rem;
+}
+
+/* ── Essay seams ── */
+.seam-card {
+  border-left: 4px solid var(--accent);
+  background: var(--accent-light);
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 1.4rem;
+  border-radius: 0 8px 8px 0;
+}
+.seam-card h3 { margin-top: 0; }
+.seam-best {
+  border-left-color: #2d8653;
+  background: #f0fff4;
+}
+
+/* ── Key quote boxes ── */
+.keyquote {
+  border: 1px dashed #aaa;
+  background: #fffdf4;
+  padding: 0.7rem 1rem;
+  font-style: italic;
+  font-size: 0.91rem;
+  margin: 0.8rem 0;
+  border-radius: 4px;
+}
+.keyquote cite {
+  display: block;
+  font-style: normal;
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 0.3rem;
+}
+
+/* ── Callout overrides ── */
+.callout { margin-bottom: 1rem; }
+
+/* ── Mermaid diagrams ── */
+.mermaid svg { max-width: 100%; height: auto; }
+
+/* ── Tighten up heading spacing ── */
+h2 { margin-top: 2rem; }
+h3 { margin-top: 1.5rem; }
+
+/* ══════════ EVIDENCE BANK ══════════ */
+#eb-app { margin-top: 1rem; }
+
+.eb-searchbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: white;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #e3e8ee;
+}
+#eb-search {
+  width: 100%;
+  font-size: 1rem;
+  padding: 0.6rem 0.9rem;
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+#eb-search:focus { outline: none; box-shadow: 0 0 0 3px var(--accent-light); }
+
+.eb-facets {
+  margin: 0.9rem 0 0.4rem;
+}
+.eb-facet-group { margin-bottom: 0.55rem; }
+.eb-facet-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #888;
+  margin-right: 0.5rem;
+  display: inline-block;
+  min-width: 78px;
+}
+.eb-chip {
+  display: inline-block;
+  font-size: 0.78rem;
+  padding: 3px 10px;
+  margin: 0 5px 5px 0;
+  border-radius: 14px;
+  border: 1px solid #cdd6e0;
+  background: #f4f6f9;
+  color: #3a4a5a;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.12s;
+}
+.eb-chip:hover { border-color: var(--accent); color: var(--accent); }
+.eb-chip.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+  font-weight: 600;
+}
+
+.eb-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.6rem 0 1rem;
+}
+#eb-count { font-size: 0.9rem; color: #555; font-weight: 600; }
+#eb-clear {
+  font-size: 0.8rem;
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: 1px solid #cdd6e0;
+  background: white;
+  cursor: pointer;
+  color: #b91c1c;
+}
+#eb-clear:hover { background: #fef2f2; }
+
+/* ── Result cards ── */
+.eb-card {
+  border: 1px solid #dde3ea;
+  border-left: 5px solid #999;
+  border-radius: 7px;
+  padding: 0.85rem 1.05rem;
+  margin-bottom: 0.95rem;
+  background: #fff;
+}
+.eb-card[data-type="reframe"]   { border-left-color: #2c6fad; }
+.eb-card[data-type="mechanism"] { border-left-color: #6a3d9a; }
+.eb-card[data-type="evidence"]  { border-left-color: #2d8653; }
+.eb-card[data-type="claim"]     { border-left-color: #b5651d; }
+.eb-card[data-type="counter"]   { border-left-color: #b91c1c; }
+.eb-card[data-type="method"]    { border-left-color: #0e7490; }
+
+.eb-card-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.35rem;
+}
+.eb-type {
+  font-size: 0.66rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 2px 7px;
+  border-radius: 4px;
+  color: white;
+}
+.eb-type-reframe   { background: #2c6fad; }
+.eb-type-mechanism { background: #6a3d9a; }
+.eb-type-evidence  { background: #2d8653; }
+.eb-type-claim     { background: #b5651d; }
+.eb-type-counter   { background: #b91c1c; }
+.eb-type-method    { background: #0e7490; }
+
+.eb-card-title { font-weight: 700; font-size: 0.99rem; }
+.eb-card-source { font-size: 0.82rem; color: #777; }
+.eb-card-body { font-size: 0.92rem; margin: 0.35rem 0; }
+.eb-usewhen {
+  font-size: 0.85rem;
+  background: #f0f6fc;
+  border-radius: 5px;
+  padding: 0.4rem 0.6rem;
+  margin-top: 0.45rem;
+}
+.eb-usewhen b { color: var(--accent); }
+.eb-quote {
+  font-style: italic;
+  font-size: 0.88rem;
+  border-left: 2px solid #ccc;
+  padding-left: 0.7rem;
+  margin: 0.45rem 0;
+  color: #444;
+}
+.eb-quote cite { display: block; font-style: normal; font-size: 0.76rem; color: #888; }
+.eb-card-tags { margin-top: 0.45rem; }
+.eb-minitag {
+  display: inline-block;
+  font-size: 0.68rem;
+  padding: 1px 6px;
+  margin: 0 3px 3px 0;
+  border-radius: 3px;
+  background: #eef1f5;
+  color: #667;
+}
+.eb-empty {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  color: #999;
+  font-size: 0.95rem;
+}
+
+/* ── Step boxes (Argument Builder) ── */
+.step-box {
+  border: 1px solid #dde3ea;
+  border-radius: 8px;
+  padding: 0 1.2rem 0.6rem;
+  margin-bottom: 1.3rem;
+  background: #fafbfc;
+}
+.step-num {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  font-weight: 800;
+  font-size: 0.9rem;
+  width: 1.9rem; height: 1.9rem;
+  line-height: 1.9rem;
+  text-align: center;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+}
+
+/* ── Prompt family cards ── */
+.family-card {
+  border: 1px solid #dde3ea;
+  border-radius: 8px;
+  padding: 0.4rem 1.2rem 1rem;
+  margin-bottom: 1.5rem;
+  background: #fafbfc;
+}
+.family-card .fc-thesis {
+  background: #f0fff4;
+  border: 1px solid #b7e4c7;
+  border-radius: 6px;
+  padding: 0.5rem 0.8rem;
+  font-size: 0.9rem;
+  margin-top: 0.6rem;
+}
